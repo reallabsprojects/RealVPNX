@@ -1,7 +1,15 @@
 # RealVPNX Falcon
 
-[Product website / وب‌سایت رسمی](https://reallabsprojects.github.io/RealVPNX/) · [English](https://reallabsprojects.github.io/RealVPNX/en.html)
+[Product website / وب‌سایت محصول](https://reallabsprojects.github.io/RealVPNX/) · [English](https://reallabsprojects.github.io/RealVPNX/en.html)
 
 A Windows desktop client for connection profiles and local-proxy diagnostics, designed by Amir Mirbagheri at Real Labs.
 
-This repository contains the public product website. Falcon 1.6.1 is an unsigned release candidate; no public installer is available. The application source and release candidate are not included in this branch.
+## Falcon 1.6.1 public pre-release
+
+[Release notes and Windows installer](https://github.com/reallabsprojects/RealVPNX/releases/tag/v1.6.1) · Installer: `RealVPNX-1.6.1-Setup.exe`.
+
+This is an unsigned pre-release for evaluation, not production use. Clean Windows installation and live traffic routing have not been verified. This branch contains the product website, not the application source.
+
+## پیش‌انتشار عمومی فالکن ۱٫۶٫۱
+
+[یادداشت‌های انتشار و نصب‌کنندهٔ ویندوز](https://github.com/reallabsprojects/RealVPNX/releases/tag/v1.6.1). این نسخه برای ارزیابی عرضه شده و امضای دیجیتال ندارد. نصب روی ویندوز تمیز و عبور واقعی ترافیک هنوز تأیید نشده‌اند.
