@@ -2,7 +2,11 @@
 
 [Product website / وب‌سایت محصول](https://reallabsprojects.github.io/RealVPNX/) · [English](https://reallabsprojects.github.io/RealVPNX/en.html)
 
-A Windows desktop client for connection profiles and local-proxy diagnostics, designed by Amir Mirbagheri at Real Labs.
+A Windows desktop client for connection profiles and local-proxy diagnostics.
+
+<img src="./real-labs-34b-07.png" width="72" height="72" alt="Real Labs">
+
+**Creator / سازنده:** Amir Mirbagheri / امیر میرباقری · **Real Labs**
 
 ## Falcon 1.6.1 public pre-release
 
