@@ -1,17 +1,25 @@
 # Verify a RealVPNX installer | بررسی نصب‌کنندهٔ فالکن
 
-Only download the Windows installer and `SHA256SUMS.txt` from the same official [RealVPNX release](https://github.com/reallabsprojects/RealVPNX/releases). This project does not distribute VPN subscriptions, accounts, or Xray inside its installer. Get the core from its official publisher and use only profiles you are authorized to use.
+Release 1.6.3 is an unsigned Windows x64 evaluation build; do not rely on it for privacy or production use. Download the installer and `SHA256SUMS.txt` only from the same official [RealVPNX release](https://github.com/reallabsprojects/RealVPNX/releases). This project does not distribute VPN subscriptions, accounts, or Xray inside its installer. For any later verified test, get the core from its official publisher and use only authorized test profiles.
 
-1. In PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\RealVPNX-1.6.3-Setup.exe'` within the download directory. Change the filename only to match the version you downloaded.
+1. **Check the downloaded bytes without running the installer.** In PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\RealVPNX-1.6.3-Setup.exe'` within the download directory. Change the filename only to match the version you downloaded.
 2. Compare the entire resulting hash with the matching entry in `SHA256SUMS.txt`. If it does not match, stop. A matching hash detects differences from the published artifact; it is not a publisher signature.
-3. Check the signature with `Get-AuthenticodeSignature -LiteralPath '.\RealVPNX-1.6.3-Setup.exe'`. Release 1.6.3 is an **unsigned pre-release** intended for evaluation. Do not turn off Windows security or bypass a warning.
-4. Use **Exit safely** in the running app before upgrading. Back up your profiles first. If restoring the previous Windows proxy fails, keep the app and its recovery data, and report the error without logs that contain keys, profile content, or subscription URLs.
+3. Check the signature with `Get-AuthenticodeSignature -LiteralPath '.\RealVPNX-1.6.3-Setup.exe' | Format-List Status,StatusMessage,SignerCertificate`. If status is not `Valid` or the expected publisher cannot be verified independently, stop; do not run the file or bypass a Windows warning. Release 1.6.3 is known to be unsigned. Matching SHA-256 does not remove this limitation.
+4. Only for a later verified, trusted upgrade: use **Exit safely** in the running app before upgrading. Back up your profiles first. If restoring the previous Windows proxy fails, keep the app and its recovery data, and report the error without logs that contain keys, profile content, or subscription URLs.
+
+### Release validation not yet completed
+
+The public repository contains website files, not the application source. The existing release reports 32 Go tests, bilingual interface checks and installer-structure inspection. Clean Windows installation/removal, signature verification, Windows proxy restoration, and actual traffic routing remain release gates. Local-proxy diagnostics do not prove all-app/device-wide tunnelling. Do not supply real profiles or credentials to an unverified build.
 
 ## فارسی
 
-نصاب و `SHA256SUMS.txt` را از یک [انتشار رسمی RealVPNX](https://github.com/reallabsprojects/RealVPNX/releases) بگیرید. نصاب شامل سرویس VPN، اشتراک یا هستهٔ Xray نیست. برای آزمایش، از هستهٔ رسمی و پروفایل مجاز استفاده کنید.
+نسخهٔ ۱٫۶٫۳ برای ارزیابی، ویندوز x64 و بدون امضای دیجیتال است. برای حریم خصوصی یا استفادهٔ عملیاتی به آن تکیه نکنید. نصاب و `SHA256SUMS.txt` را از یک [انتشار رسمی RealVPNX](https://github.com/reallabsprojects/RealVPNX/releases) بگیرید. نصاب شامل سرویس VPN، اشتراک یا هستهٔ Xray نیست. فقط برای آزمون بعدیِ تأییدشده، از هستهٔ رسمی و پروفایل آزمایشی مجاز استفاده کنید.
 
-۱. در پوشهٔ دانلود، دستور PowerShell مرحلهٔ اول را اجرا کنید. اگر نام فایل فرق دارد فقط نام فایل را تغییر بدهید.
+۱. بدون اجرای نصاب، در پوشهٔ دانلود دستور PowerShell مرحلهٔ اول را اجرا کنید. اگر نام فایل فرق دارد فقط نام فایل را تغییر بدهید.
 ۲. تمام کاراکترهای هش را با سطر متناظر در `SHA256SUMS.txt` مقایسه کنید. در صورت اختلاف، ادامه ندهید. تطابق هش به‌معنی داشتن امضای معتبر ناشر نیست.
-۳. برای وضعیت امضا فرمان PowerShell مرحلهٔ سوم را اجرا کنید. نسخهٔ ۱٫۶٫۳ پیش‌انتشار بدون امضا برای ارزیابی است؛ تنظیمات امنیتی ویندوز را تغییر ندهید و هشدار را دور نزنید.
-۴. قبل از ارتقا از پروفایل‌ها پشتیبان بگیرید و از داخل برنامه «خروج ایمن» بزنید. اگر بازیابی پروکسی ناموفق بود، برنامه و دادهٔ بازیابی را نگه دارید. در گزارش، کلید، فایل پروفایل یا لینک اشتراک نفرستید.
+۳. برای وضعیت امضا فرمان PowerShell مرحلهٔ سوم را اجرا کنید. اگر نتیجه Valid نیست یا هویت ناشر را به‌طور مستقل نمی‌توانید تأیید کنید، ادامه ندهید. نسخهٔ ۱٫۶٫۳ بدون امضا است؛ نصاب را اجرا نکنید، تنظیمات امنیتی ویندوز را تغییر ندهید و هشدار را دور نزنید.
+۴. فقط برای ارتقای بعدیِ تأییدشده و قابل اعتماد، قبل از ارتقا از پروفایل‌ها پشتیبان بگیرید و از داخل برنامه «خروج ایمن» بزنید. اگر بازیابی پروکسی ناموفق بود، برنامه و دادهٔ بازیابی را نگه دارید. در گزارش، کلید، فایل پروفایل یا لینک اشتراک نفرستید.
+
+### آزمون‌های تکمیل‌نشده
+
+مخزن عمومی شامل وب‌سایت است، نه سورس برنامهٔ دسکتاپ. گزارش انتشار شامل ۳۲ آزمون Go، رابط دوزبانه و بررسی ساختار نصاب است. نصب و حذف روی ویندوز تمیز، تأیید امضا، بازیابی تنظیمات پراکسی و مسیر واقعی ترافیک هنوز باید آزموده شوند. عیب‌یابی پراکسی محلی، عبور ترافیک همهٔ برنامه‌ها یا تونل سراسری را تأیید نمی‌کند. پروفایل واقعی یا اطلاعات محرمانه به نسخهٔ تأییدنشده ندهید.

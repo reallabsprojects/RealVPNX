@@ -3,3 +3,5 @@
 .labs-credit{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .labs-credit img{display:block;width:38px;height:38px;border-radius:9px;object-fit:contain}
 .labs-credit strong{color:inherit}.labs-credit div{min-width:0;overflow-wrap:anywhere;line-height:1.55}
+
+.warning{border:1px solid #e5ba79;border-inline-start:4px solid #e5ba79;border-radius:.65rem;background:#2c2930;color:#ffe4b9;padding:.85rem 1rem;margin:1.15rem 0 .4rem}.warning strong{display:block;color:#ffdd9f}.source-note{font-size:.875rem;overflow-wrap:anywhere}
