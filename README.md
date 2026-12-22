@@ -35,3 +35,5 @@ This is an unsigned pre-release for evaluation, not production use. The release 
 [Rights notice](NOTICE.md) · [Privacy information](PRIVACY.md) · [Security information](SECURITY.md). The desktop source, build documentation and necessary authored assets are [MIT-licensed](LICENSE); see the exact scope in [NOTICE.md](NOTICE.md). Trademark and third-party rights are preserved. Actual traffic validation is still pending.
 
 [حقوق اثر](NOTICE.md) · [اطلاعات حریم خصوصی](PRIVACY.md) · [اطلاعات امنیتی](SECURITY.md). سورس، مستندات ساخت و دارایی‌های اصیل لازم تحت [مجوز MIT](LICENSE) منتشر شده‌اند؛ دامنهٔ دقیق مجوز در NOTICE آمده است. آزمون عبور واقعی ترافیک هنوز تأیید نشده است.
+
+[Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
