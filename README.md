@@ -21,3 +21,9 @@ This is an unsigned pre-release for evaluation, not production use. The release 
 [راهنمای تطبیق هش و بررسی امضای فایل](docs/verify-installers.md) را پیش از دانلود بخوانید؛ هش جایگزین امضای ناشر نیست. اگر ویندوز مانع اجرا شد، محافظت‌های امنیتی را غیرفعال نکنید.
 
 [دانلود نصاب بدون امضای x64](https://github.com/reallabsprojects/RealVPNX/releases/download/v1.6.3/RealVPNX-1.6.3-Setup.exe) · [فایل هش SHA-256](https://github.com/reallabsprojects/RealVPNX/releases/download/v1.6.3/SHA256SUMS.txt)
+
+## Rights, privacy and security | حقوق، حریم خصوصی و امنیت
+
+[Rights notice](NOTICE.md) · [Privacy information](PRIVACY.md) · [Security information](SECURITY.md). Original materials remain rights-reserved; no additional open-source license is granted. The third-party components keep their own terms. The desktop source and traffic validation are not provided by this public website repository.
+
+[حقوق اثر](NOTICE.md) · [اطلاعات حریم خصوصی](PRIVACY.md) · [اطلاعات امنیتی](SECURITY.md). مجوز متن‌باز جدید برای مواد اصیل صادر نشده و شرایط آثار شخص ثالث پابرجاست. سورس برنامه و تأیید عبور واقعی ترافیک در این مخزن عمومی ارائه نشده است.

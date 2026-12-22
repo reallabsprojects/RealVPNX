@@ -1,0 +1,39 @@
+# Local configuration and sensitive material
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.pem
+*.pfx
+*.p12
+*.log
+*.db
+*.sqlite
+*.sqlite3
+secrets/
+credentials/
+config.local.*
+settings.local.*
+# Build / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+coverage/
+dist/
+build/
+*.tmp
+# Local IDE and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Do not commit private connection profiles or installer builds
+profiles/
+subscriptions/
+*.ovpn
+*.exe
+*.msi
+*.dll
+proxy-recovery/
