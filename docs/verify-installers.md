@@ -9,7 +9,7 @@ Release 1.6.3 is an unsigned Windows x64 evaluation build; do not rely on it for
 
 ### Release validation not yet completed
 
-The public repository contains website files, not the application source. The existing release reports 32 Go tests, bilingual interface checks and installer-structure inspection. Clean Windows installation/removal, signature verification, Windows proxy restoration, and actual traffic routing remain release gates. Local-proxy diagnostics do not prove all-app/device-wide tunnelling. Do not supply real profiles or credentials to an unverified build.
+The public repository contains website files, not the application source. The existing release reports 32 Go tests, bilingual interface checks and installer-structure inspection. [Clean offline Sandbox installation and removal passed](offline-sandbox-qa-2026-12-22.md). Trusted signing, Windows proxy restoration after a successful connection, and actual traffic routing remain release gates. Local-proxy diagnostics do not prove all-app/device-wide tunnelling. Do not supply real profiles or credentials to an unverified build.
 
 ## فارسی
 
@@ -22,4 +22,4 @@ The public repository contains website files, not the application source. The ex
 
 ### آزمون‌های تکمیل‌نشده
 
-مخزن عمومی شامل وب‌سایت است، نه سورس برنامهٔ دسکتاپ. گزارش انتشار شامل ۳۲ آزمون Go، رابط دوزبانه و بررسی ساختار نصاب است. نصب و حذف روی ویندوز تمیز، تأیید امضا، بازیابی تنظیمات پراکسی و مسیر واقعی ترافیک هنوز باید آزموده شوند. عیب‌یابی پراکسی محلی، عبور ترافیک همهٔ برنامه‌ها یا تونل سراسری را تأیید نمی‌کند. پروفایل واقعی یا اطلاعات محرمانه به نسخهٔ تأییدنشده ندهید.
+مخزن عمومی شامل وب‌سایت است، نه سورس برنامهٔ دسکتاپ. گزارش انتشار شامل ۳۲ آزمون Go، رابط دوزبانه و بررسی ساختار نصاب است. [نصب و حذف در Sandbox آفلاین موفق بودند](offline-sandbox-qa-2026-12-22.md). امضای معتبر، بازیابی پراکسی پس از اتصال موفق و مسیر واقعی ترافیک هنوز باید بررسی شوند. عیب‌یابی پراکسی محلی، عبور ترافیک همهٔ برنامه‌ها یا تونل سراسری را تأیید نمی‌کند. پروفایل واقعی یا اطلاعات محرمانه به نسخهٔ تأییدنشده ندهید.
