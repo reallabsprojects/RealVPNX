@@ -39,8 +39,8 @@ class PublicSiteTest(unittest.TestCase):
 
     def test_bilingual_disclosures(self):
         for file, lang, direction, words in (
-            ("index.html", "fa", "rtl", ("بدون امضای دیجیتال", "تأیید نشده", "هشدارهای امنیتی ویندوز را دور نزنید", "نه سورس برنامه")),
-            ("en.html", "en", "ltr", ("Unsigned Windows x64 preview", "have not been verified", "bypass Windows security warnings", "not the desktop application source")),
+            ("index.html", "fa", "rtl", ("بدون امضای دیجیتال", "تأیید نشده", "هشدارهای امنیتی ویندوز را دور نزنید", "سورس برنامهٔ دسکتاپ با مجوز MIT منتشر شده است")),
+            ("en.html", "en", "ltr", ("Unsigned Windows x64 preview", "have not been verified", "bypass Windows security warnings", "desktop source is now public under MIT")),
         ):
             with self.subTest(file=file):
                 d = Document(ROOT / file)
@@ -69,7 +69,7 @@ class PublicSiteTest(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertLess(readme.index("unsigned pre-release"), readme.index("Setup.exe"))
         guide = (ROOT / "docs" / "verify-installers.md").read_text(encoding="utf-8")
-        for phrase in ("Get-FileHash", "Get-AuthenticodeSignature", "status is not `Valid`", "do not run the file", "not the application source", "without running the installer", "پروفایل واقعی یا اطلاعات محرمانه"):
+        for phrase in ("Get-FileHash", "Get-AuthenticodeSignature", "status is not `Valid`", "do not run the file", "desktop source is now public", "without running the installer", "پروفایل واقعی یا اطلاعات محرمانه"):
             self.assertIn(phrase, guide)
 
 

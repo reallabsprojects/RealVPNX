@@ -37,3 +37,8 @@ subscriptions/
 *.msi
 *.dll
 proxy-recovery/
+
+/source/setup/payload/
+/source/profiles.json
+/source/proxy-backup.json
+/source/config.json

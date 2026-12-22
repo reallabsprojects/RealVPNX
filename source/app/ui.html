@@ -1,0 +1,523 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RealVPNX Falcon</title><link rel="icon" type="image/x-icon" href="/brand/RealVPNX.ico"><style>
+:root{color-scheme:dark;--bg:#0b101a;--rail:#101724;--panel:#151e2d;--panel2:#111a28;--line:#263349;--txt:#f0f5ff;--muted:#96a5bb;--accent:#67e7c2;--accent2:#80a5ff;--danger:#ff879a;--shadow:0 16px 50px #0003}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.6 'Segoe UI',Tahoma,sans-serif}body.light{color-scheme:light;--bg:#eff3f8;--rail:#fff;--panel:#fff;--panel2:#f5f8fc;--line:#dce4ee;--txt:#18283e;--muted:#5d718b;--accent:#087b65;--accent2:#345fbd;--danger:#b83253;--shadow:0 12px 35px #1d35500c}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:var(--panel2);color:var(--txt);padding:9px 14px;border-radius:10px;transition:.16s}button:hover{border-color:var(--accent);transform:translateY(-1px)}button:disabled{opacity:.45;cursor:not-allowed;transform:none}button.primary{background:var(--accent);color:#09251e;border-color:transparent;font-weight:750}body.light button.primary{color:white}button.danger{color:var(--danger)}input,textarea,select{background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--accent)}textarea{resize:vertical;min-height:150px}a{color:var(--accent2)}.shell{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:100vh}.rail{background:var(--rail);border-inline-end:1px solid var(--line);padding:24px 16px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:24px}.brand{display:flex;gap:10px;align-items:center;direction:ltr}.mark{width:42px;height:42px;display:grid;place-items:center;background:linear-gradient(150deg,#8df4d5,#588bf0);border-radius:13px;color:#102535;font-size:24px;font-weight:900;box-shadow:0 5px 22px #6ee7c232}.brand strong{font-size:19px;letter-spacing:-.8px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.6px}.nav{display:grid;gap:7px}.nav button{display:flex;align-items:center;gap:11px;text-align:start;border-color:transparent;background:transparent;color:var(--muted);padding:12px}.nav button.active{background:var(--panel);color:var(--accent);border-color:var(--line)}.ico{width:21px;height:21px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.ico svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}.railfoot{margin-top:auto;display:grid;gap:12px}.small{font-size:12px;color:var(--muted)}.main{padding:26px 32px 32px;max-width:1500px;width:100%;margin:auto;align-self:start}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:25px}.top h1{font-size:26px;margin:0;letter-spacing:-.5px}.top p{margin:2px 0 0;color:var(--muted)}.tag{font-size:11px;border:1px solid var(--line);color:var(--muted);padding:5px 9px;border-radius:20px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;direction:ltr}.dot{width:8px;height:8px;background:#8897ae;border-radius:50%;display:inline-block}.dot.on{background:var(--accent);box-shadow:0 0 12px var(--accent)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:21px;box-shadow:var(--shadow)}.hero{position:relative;overflow:hidden;min-height:265px;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:20px;background:radial-gradient(ellipse at 90% 0%,#3c86b321,transparent 60%),var(--panel)}.hero:before{content:'';position:absolute;width:340px;height:340px;border:1px solid #73a6ff16;border-radius:50%;inset-inline-end:-100px;top:-120px;pointer-events:none}.hero h2{font-size:31px;line-height:1.3;margin:12px 0 5px}.hero p{color:var(--muted);margin:0 0 18px}.powerbox{display:grid;justify-items:center;gap:10px}.power{height:116px;width:116px;border-radius:50%;border:1px solid #729ff380;background:radial-gradient(circle,#2c4661,#1a2b40);color:#9fbfff;box-shadow:0 0 0 12px #6d9bee0d,0 0 0 24px #6d9bee06;display:grid;place-items:center}.power .ico{height:44px;width:44px}.power.on{color:#9cfbe0;border-color:#64e6bd;background:radial-gradient(circle,#25645d,#163c3a);box-shadow:0 0 0 12px #6ee7c21a,0 0 0 24px #6ee7c209,0 0 45px #6ee7c220}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0}.metric{padding:14px 17px;display:grid;gap:5px}.metric strong{font-size:23px;direction:ltr;text-align:start;overflow-wrap:anywhere}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px}.sectionhead h2{font-size:17px;margin:0}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.server{display:flex;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.server:last-child{border:0}.servericon{width:41px;height:41px;border-radius:11px;background:#6c9de91a;color:var(--accent2);display:grid;place-items:center;flex-shrink:0}.servermain{min-width:100px;flex:1}.servermain b,.servermain small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.servermain small{color:var(--muted);direction:ltr;text-align:left}html[dir=rtl] .servermain small{text-align:right}.metric strong{text-align:inherit}.selected{color:var(--accent);font-size:12px}.empty{padding:30px 12px;text-align:center;color:var(--muted)}.split{display:grid;grid-template-columns:1fr 1fr;gap:15px}.stack{display:grid;gap:15px}.field{display:grid;gap:5px;margin:10px 0}.field label{color:var(--muted);font-size:12px}.check{display:flex;align-items:center;gap:8px}.check input{width:auto}.view[hidden]{display:none}.toast{position:fixed;bottom:22px;inset-inline-end:24px;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:14px 18px;max-width:80vw;z-index:4}.toast.err{border-color:var(--danger);color:var(--danger)}dialog{background:var(--panel);color:var(--txt);border:1px solid var(--line);border-radius:19px;padding:24px;width:min(580px,94vw);box-shadow:var(--shadow)}dialog::backdrop{background:#030812b9}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.8 Consolas,monospace;color:var(--muted);min-height:200px;direction:ltr;text-align:left}.warn{border:1px solid #c29f5355;background:#c29f5310;border-radius:11px;padding:12px;color:var(--muted)}.ltr{direction:ltr;text-align:left}.spacer{flex:1}.search{max-width:270px}.page{display:grid;gap:15px}.hide{display:none!important}@media(max-width:900px){.shell{grid-template-columns:68px 1fr}.rail{padding:20px 9px}.rail .brand>div:last-child,.nav button span:not(.ico),.railfoot .small,.railfoot button span:not(.ico){display:none}.nav button{justify-content:center;padding:12px}.brand{justify-content:center}.main{padding:20px}.railfoot button{padding:9px}.split{grid-template-columns:1fr}}@media(max-width:580px){.main{padding:12px}.hero{grid-template-columns:1fr;min-height:unset}.grid{grid-template-columns:1fr}.top{flex-wrap:wrap}.server{flex-wrap:wrap}.panel{padding:14px}.search{max-width:100%}}
+
+.quick{background:linear-gradient(120deg,#6275ef,#7856cc);color:white;font-weight:700;border:0}.trafficstrip{display:flex;gap:15px;align-items:center;flex-wrap:wrap;margin:12px 0}.trafficstrip div{flex:1;min-width:100px}.trafficstrip strong{display:block;font-size:22px}.speedHero{text-align:center;background:radial-gradient(ellipse at 50% 0%,#617ce52d,transparent 60%),var(--panel)}.speedDial{margin:25px auto;display:flex;flex-direction:column;align-items:center;justify-content:center;border:8px solid var(--line);border-top-color:var(--accent);border-inline-end-color:var(--accent2);border-radius:50%;width:190px;height:190px;box-shadow:0 0 50px #6c8df020}.speedDial strong{font-size:43px;font-weight:750}.controls{margin-top:10px}.controls select{max-width:160px}.server input[type=checkbox]{width:16px;flex-shrink:0}.server .favorite{color:#f2c46d}.server .actions{display:flex;gap:5px;flex-wrap:wrap}.server .actions button{padding:5px 9px}.top .row{justify-content:flex-end}body.compact .shell{grid-template-columns:60px minmax(0,1fr)}body.compact .rail{padding:12px 5px}body.compact .brand>div+div,body.compact .nav button span+span,body.compact .railfoot .small,body.compact .railfoot button span+span{display:none}body.compact .main{padding:12px}body.compact .hero,body.compact .split{grid-template-columns:1fr}body.compact .grid{grid-template-columns:1fr 1fr}body.compact .server{flex-wrap:wrap}body.compact .top{flex-wrap:wrap}body.compact .power{width:90px;height:90px}body.compact .hero{padding:14px;gap:8px}body.compact .hero h2{font-size:23px}body.compact .controls select{max-width:100%}@media(max-width:700px){.shell{grid-template-columns:60px minmax(0,1fr)}.rail{padding:12px 5px}.brand>div+div,.nav button span+span,.railfoot .small,.railfoot button span+span{display:none}.main{padding:12px}.hero,.split{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.server,.top{flex-wrap:wrap}}
+/* Pine / desktop adaptation of the visible Community preview. No imported artwork. */
+:root{--bg:#0b1410;--rail:#0e1a14;--panel:#13231b;--panel2:#0e1c15;--line:#2a4336;--txt:#f2fbf4;--muted:#a9c1b0;--accent:#94efad;--accent2:#66c6a9;--danger:#ffadb0;--shadow:0 12px 30px #0002}
+body.light{--bg:#eef5ef;--rail:#f7fbf7;--panel:#fff;--panel2:#eef7ef;--line:#c3d9ca;--txt:#132e22;--muted:#476758;--accent:#216744;--accent2:#206a61;--danger:#a42e48;--shadow:0 12px 30px #27694613}
+body{background:radial-gradient(ellipse at 60% -30%,#488e6027,transparent 58%),var(--bg)}
+.shell{grid-template-columns:208px minmax(0,1fr)}
+.rail{padding:27px 15px;z-index:3;gap:26px}
+.brand .mark{background:#a2e9b5;color:#123920;box-shadow:none;border-radius:14px}
+.brand .mark svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.brand strong{font-weight:750}.brand small{letter-spacing:.085em}
+.nav button{border-radius:13px;font-weight:600;min-height:44px}
+.nav button.active{background:var(--panel);color:var(--accent);box-shadow:inset 3px 0 var(--accent)}
+html[dir=rtl] .nav button.active{box-shadow:inset -3px 0 var(--accent)}
+.main{padding:27px clamp(18px,3vw,42px);max-width:1340px}
+.panel{border-radius:22px}
+.top{margin-bottom:20px}.top .row{justify-content:flex-end}
+.hero{min-height:295px;gap:30px;padding:26px clamp(20px,4vw,47px);background:radial-gradient(ellipse at 10% 70%,#50a96935,transparent 64%),var(--panel);isolation:isolate}
+html[dir=ltr] .hero{background:radial-gradient(ellipse at 90% 70%,#50a96935,transparent 64%),var(--panel)}
+.hero:before{display:none}.hero h2{font-size:clamp(23px,3.3vw,40px);margin:14px 0 7px}
+.hero .tag{background:var(--panel2);color:var(--txt);padding:5px 12px}
+.hero .row{margin-top:20px}.hero .row .small{width:100%;margin-top:3px}
+#progress:empty,#connectHelp:empty{display:none}
+.powerbox{position:relative;min-height:220px;align-content:center;gap:21px;z-index:0}
+.powerbox:before{content:'';position:absolute;z-index:-1;inset:50% auto auto 50%;width:218px;height:218px;transform:translate(-50%,-50%);border-radius:50%;border:1px solid #86ce9e50;background:repeating-radial-gradient(circle,#6dbb8622 0 1px,transparent 1px 28px);pointer-events:none}
+.power{height:118px;width:118px;color:var(--muted);background:var(--panel2);border:1px solid var(--line);box-shadow:0 0 0 10px #80cf9822,0 0 0 22px #80cf9812}
+.power.on{color:#d0ffdb;border-color:#95edac;background:radial-gradient(circle,#3c8b54,#174a31);box-shadow:0 0 0 10px #76e59a36,0 0 0 22px #76e59a15,0 0 60px #7fef9b30}
+.power .ico{width:37px;height:37px}
+.quick{border:1px solid var(--line);background:var(--panel2);color:var(--accent)}
+.dot.on{box-shadow:0 0 10px #6dd98d}.tag{direction:inherit}
+#home .grid{margin:0}.metric strong{font-variant-numeric:tabular-nums}
+.trafficstrip{margin:0;gap:16px}.trafficstrip div{min-width:100px}
+.servericon{background:#70bb8f23;color:var(--accent2)}.speedHero{background:radial-gradient(ellipse at 50% 1%,#4bb66b36,transparent 63%),var(--panel)}
+.speedDial{box-shadow:0 0 40px #68cc842e}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+button,input,select{min-height:38px}#toast{max-width:min(90vw,450px)}
+body.compact .powerbox{min-height:194px}
+@media(min-width:701px) and (max-width:990px){.shell{grid-template-columns:70px minmax(0,1fr)}.rail{padding-inline:9px}.rail .brand>div:last-child,.nav button span:not(.ico),.railfoot .small,.railfoot button span:not(.ico){display:none}.nav button,.brand{justify-content:center}}
+@media(max-width:700px){.shell,body.compact .shell{display:block}.rail,body.compact .rail{position:fixed;inset:auto 0 0;height:auto;border:0;border-top:1px solid var(--line);padding:5px 6px max(6px,env(safe-area-inset-bottom));display:block}.rail .brand,.railfoot{display:none}.nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:2px}.nav button{display:grid;justify-items:center;gap:3px;padding:4px 1px;line-height:1.12;min-height:45px;font-size:10px}.nav button span:not(.ico),body.compact .nav button span+span{display:block;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}.nav button.active,html[dir=rtl] .nav button.active{box-shadow:inset 0 2px var(--accent)}.main,body.compact .main{padding:14px 13px 78px}.top{align-items:flex-start;justify-content:space-between;margin-bottom:12px}.top .row{gap:4px}.top .row button,.top select{padding-inline:7px}.hero{grid-template-columns:1fr;padding:17px;gap:10px}.hero .powerbox{grid-row:1;min-height:210px}.hero h2{margin-top:8px}.hero .row{margin-top:10px}.toast{bottom:65px}.sectionhead{flex-wrap:wrap}.servermain{min-width:0}.servermain b{white-space:normal;overflow-wrap:anywhere}.server .actions{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+.compactExit{display:none}@media(max-width:700px){.compactExit{display:inline-grid;place-items:center}}
+/* Falcon v1.0: monochrome first, Signal Mint/Teal for connectivity. */
+:root{--falcon:#17191B;--pure:#FFFFFF;--signal-teal:#008F79;--signal-mint:#3CE4C2;
+ --bg:#111315;--rail:var(--falcon);--panel:#1C2023;--panel2:#171A1D;--line:#393F44;--txt:#F6F7F9;--muted:#AFB9BF;--accent:var(--signal-mint);--accent2:#99BAEF;--danger:#FFABB1;--shadow:0 12px 30px #0002;--signal-text:#0D2722}
+body.light{--bg:#F1F4F4;--rail:var(--pure);--panel:var(--pure);--panel2:#F5F7F8;--line:#C5CDD1;--txt:var(--falcon);--muted:#475862;--accent:#006951;--accent2:#3164A0;--danger:#A4233E;--shadow:0 12px 30px #26383c0c;--signal-text:#fff}
+body{background:var(--bg)}.shell{grid-template-columns:244px minmax(0,1fr)}
+.rail{padding:26px 19px}.brand{display:grid;justify-items:start;gap:6px;max-width:100%;padding:0 2px}
+.falcon-h{width:192px;height:auto;display:block}.falcon-symbol,.mobileBrand{display:none}
+.brand .falcon-reverse{display:block}.brand .falcon-main{display:none}
+body.light .brand .falcon-reverse{display:none}body.light .brand .falcon-main{display:block}
+.brand small{display:block!important;font-size:10px;letter-spacing:.15em;padding-inline-start:8px}
+.nav button.active,html[dir=rtl] .nav button.active{background:var(--panel2);border-color:var(--line);box-shadow:none;color:var(--accent)}
+.panel{border-radius:18px}.hero,html[dir=ltr] .hero{background:radial-gradient(ellipse at 75% 100%,#008f7916,transparent 58%),var(--panel)}
+.hero h2{font-weight:750;letter-spacing:-.03em}.hero .tag{font-weight:650}
+.hero-status{display:grid;gap:10px;justify-items:start}
+.connection-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.connection-tools button{border:0;background:transparent;color:var(--muted);padding:4px 7px;font-size:12px}
+.falcon-status{width:26px;height:26px;display:inline-block}
+.hero .statuspill{padding:4px 10px 4px 6px;gap:7px;border-radius:12px}
+.statuspill[data-state=verified]{color:var(--accent);border-color:var(--accent)}
+.statuspill[data-state=warning],.statuspill[data-state=checking]{border-style:dashed}
+.powerbox:before{border-color:#008f7961;background:repeating-radial-gradient(circle,#008f792d 0 1px,transparent 1px 28px)}
+.power{color:var(--txt);background:var(--panel2);border-color:var(--line);box-shadow:0 0 0 10px #87949915,0 0 0 22px #8794990c}
+.power.on{background:#18352F;color:var(--signal-mint);border-color:var(--signal-mint);box-shadow:0 0 0 10px #3ce4c228,0 0 0 22px #3ce4c212}
+body.light .power.on{background:#DFF5F0;color:#005945;border-color:var(--signal-teal)}
+button.primary,body.light button.primary{color:var(--signal-text)}
+.quick{background:var(--panel2);color:var(--accent)}
+.servericon{background:#008f791d;color:var(--accent)}
+.speedHero{background:radial-gradient(ellipse at 55% 0%,#008f791d,transparent 64%),var(--panel)}
+.dot.on{box-shadow:0 0 10px #3ce4c27a}
+.statuspill .dot{display:none}
+.falcon-links{margin-bottom:3px}
+#windowSize{max-width:120px}
+@media(min-width:701px) and (max-width:990px){.shell,body.compact .shell{grid-template-columns:72px minmax(0,1fr)}}
+@media(min-width:701px){body.compact .brand .falcon-h{display:none}body.compact .brand .falcon-symbol{display:block}}
+@media(max-width:990px){.rail .brand .falcon-h,.brand small{display:none!important}.rail .brand{justify-items:center}.rail .brand .falcon-symbol{display:block}}
+.rail .falcon-symbol{width:31px;height:31px;object-fit:contain}
+@media(max-width:700px){.shell{display:block}.mobileBrand{display:flex;align-items:center;gap:8px;width:100%;margin-bottom:2px;direction:ltr;justify-content:flex-start}.mobileBrand .falcon-h{display:block;width:180px;height:auto}.mobileBrand .falcon-main{display:none}body.light .mobileBrand .falcon-main{display:block}body.light .mobileBrand .falcon-reverse{display:none}.hero-status{gap:4px}.hero .statuspill{margin-top:-6px}.hero .row{gap:5px}}
+@media(prefers-reduced-motion:no-preference){.statuspill:not([data-state=checking]){transition:border-color .15s ease,color .15s ease}}
+/* Falcon Workspace: design tokens and original schematic; inspired by the flow of Lumba, no copied assets. */
+:root{--surface-high:#23272b;--topology:#82a99e;--focus-ring:#3ce4c2;--motion-fast:140ms;--motion-normal:250ms;--motion-out:cubic-bezier(.22,.72,.24,1)}
+body.light{--surface-high:#f0f3f4;--topology:#337060;--focus-ring:#006951}
+body{background:var(--bg)}.shell{grid-template-columns:190px minmax(0,1fr)}
+.rail{padding:24px 12px}.brand{justify-items:center}.brand .falcon-h{width:162px}
+.main{max-width:1780px;margin:0 auto;align-self:start;padding-inline:clamp(16px,2.1vw,33px)}.top{border-bottom:1px solid var(--line);padding-bottom:17px;margin-bottom:19px;min-height:63px}.top h1{font-size:clamp(23px,2.2vw,32px)}.top .row{gap:7px}.top .row button{min-width:40px}
+.nav button{transition:background var(--motion-fast),color var(--motion-fast),border-color var(--motion-fast);border-radius:11px}
+.nav button.active,html[dir=rtl] .nav button.active{border-color:var(--line);background:var(--surface-high)}
+.nav button.active:after{content:'';margin-inline-start:auto;width:6px;height:6px;border-radius:999px;background:var(--accent);box-shadow:0 0 10px #3ce4c24e}
+.workspace-grid{display:grid;grid-template-columns:minmax(186px,.86fr) minmax(305px,1.52fr) minmax(213px,1fr);gap:13px;align-items:stretch}
+.workspace-grid>.panel{min-width:0;padding:16px;border-radius:17px}
+.workspace-head .crumb,.crumb{color:var(--muted);font-size:11px;font-weight:650;display:flex;align-items:center;gap:7px;letter-spacing:.025em;min-height:19px}
+.crumb .ico{width:15px;height:15px;color:var(--accent)}
+.workspace-head h2{font-size:clamp(17px,1.7vw,22px);margin:7px 0 3px;line-height:1.35;overflow-wrap:anywhere}
+.workspace-head p{margin:5px 0 0;color:var(--muted);font-size:12px}
+.workspace-profiles{display:flex;flex-direction:column;gap:9px}
+.workspace-profiles .sectionhead{margin:2px 0 0;gap:5px}
+.tile-icon{width:30px;min-height:30px;height:30px;display:grid;place-items:center;padding:0;border-radius:8px;color:var(--accent)}
+.tile-icon .ico{width:16px;height:16px}
+.workspace-search{position:relative;display:block}
+.workspace-search .ico{position:absolute;inset-inline-start:9px;top:10px;width:16px;height:16px;color:var(--muted);pointer-events:none}
+.workspace-search input{padding:7px 7px;padding-inline-start:31px;min-height:36px;font-size:12px}
+.workspace-list-heading{display:flex;align-items:center;justify-content:space-between;color:var(--muted);gap:4px;font-size:11px;margin-top:3px}
+.workspace-list-heading strong{border-radius:7px;background:var(--surface-high);padding:2px 6px;font-size:11px;color:var(--txt);min-width:19px;text-align:center}
+#recentList{display:grid;gap:6px;max-height:294px;overflow:auto;scrollbar-width:thin;padding:2px;min-height:56px}
+#recentList .empty{padding:9px 3px;font-size:12px;text-align:start}
+.workspace-profile{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px;padding:7px 8px;border:1px solid var(--line);border-radius:9px;background:var(--panel2);color:var(--txt);text-align:start;font-size:12px;min-height:45px}
+.workspace-profile:hover,.workspace-profile[aria-pressed=true]{border-color:var(--accent)}
+.workspace-profile[aria-pressed=true]{background:var(--surface-high);opacity:1;cursor:default}
+.workspace-profile strong,.workspace-profile small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.workspace-profile small{color:var(--muted);font-size:10px;margin-top:1px}
+.workspace-profile i{width:6px;height:6px;border-radius:50%;background:var(--line)}
+.workspace-profile[aria-pressed=true] i{background:var(--accent)}
+.workspace-link{margin-top:auto;text-align:start;font-size:12px;min-height:35px;background:transparent;color:var(--accent);padding:7px 0;border:1px solid transparent}
+.workspace-map{display:flex;flex-direction:column;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 46%,#008f7916,transparent 71%),var(--panel)}
+.workspace-map .workspace-head{z-index:1}
+.network-scene{position:relative;flex:1;display:grid;place-items:center;min-height:175px;max-height:360px;aspect-ratio:1.75;direction:ltr}
+.network-scene svg{width:100%;height:auto;color:var(--topology);align-self:center;overflow:visible}
+.route-shadow{stroke:#3ce4c2;stroke-width:11;stroke-opacity:0;filter:blur(4px)}
+.route-line{stroke:currentColor;stroke-width:2;stroke-dasharray:3 7;opacity:.73;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.node-outer{fill:#35e3c210;stroke:currentColor;stroke-width:1;opacity:.8}
+.node-inner{fill:currentColor;stroke:var(--panel);stroke-width:2}
+.network-scene .middle{transform-box:fill-box;transform-origin:center}
+.workspace-map[data-state=verified] .route-shadow{stroke-opacity:.55}.workspace-map[data-state=verified] .route-line{stroke:var(--accent);opacity:1;stroke-dasharray:none}.workspace-map[data-state=verified] .node-inner{fill:var(--accent)}.workspace-map[data-state=warning] .route-line{stroke:#cc894c}
+.map-label{position:absolute;max-width:41%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block;background:var(--panel2);border:1px solid var(--line);padding:2px 5px;border-radius:5px;color:var(--txt);font-size:clamp(8px,.86vw,11px);text-align:center;transform:translate(-50%,0)}
+.map-local{left:20%;top:67%}.map-profile{left:52%;top:19%}.map-check{left:82%;top:58%}
+.map-caption{color:var(--muted);font-size:10px;display:flex;gap:7px;align-items:center;line-height:1.45;margin:3px 0 9px}
+.map-caption .ico{flex:none;width:13px;height:13px;color:var(--accent)}
+.workspace-metrics{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:10px;background:var(--panel2);margin-top:auto}
+.workspace-metrics div{padding:8px 10px;min-width:0;overflow-wrap:anywhere}
+.workspace-metrics div+div{border-inline-start:1px solid var(--line)}
+.workspace-metrics span,.workspace-metrics strong{display:block}.workspace-metrics strong{font-size:13px;color:var(--txt);font-variant-numeric:tabular-nums}
+.workspace-session{display:flex;flex-direction:column;gap:9px}
+.workspace-session .statuspill{margin-top:5px;max-width:100%;white-space:normal;line-height:1.4;padding:3px 7px;gap:5px}
+.workspace-session .statuspill img{width:22px;height:22px;flex-shrink:0}
+.workspace-session .powerbox{min-height:112px;gap:9px;margin:6px 0 2px}
+.workspace-session .powerbox:before{width:107px;height:107px;top:43%;opacity:.55}
+.workspace-session .power{width:62px;height:62px;min-width:62px;border-radius:50%;box-shadow:0 0 0 5px #87949913,0 0 0 12px #87949908}
+.workspace-session .power.on{box-shadow:0 0 0 5px #3ce4c222,0 0 0 12px #3ce4c213}
+.workspace-session .power .ico{width:26px;height:26px}
+.session-time{background:var(--panel2);padding:0 6px;border-radius:6px;font-variant-numeric:tabular-nums;z-index:1}
+.session-profile{border-block:1px solid var(--line);padding:6px 0;line-height:1.4}
+.session-profile p{margin:2px 0;font-weight:650;overflow-wrap:anywhere}
+.session-actions{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.session-actions button{white-space:normal;padding:5px;font-size:11px;min-height:36px}
+.session-actions #connect{grid-column:1/-1;font-size:13px}
+.session-help{font-size:11px;margin-top:auto;line-height:1.5}
+.workspace-traffic{display:grid;grid-template-columns:1.25fr 1fr 1fr auto;gap:15px;align-items:center;padding:11px 16px}
+.workspace-amount{min-width:0;border-inline-start:1px solid var(--line);padding-inline-start:12px}
+.workspace-amount strong,.workspace-amount span{display:block;overflow-wrap:anywhere}
+.workspace-amount strong{font-size:17px;font-variant-numeric:tabular-nums}
+.workspace-traffic .row button{padding:6px 8px;min-height:34px;font-size:11px}
+.app-disclaimer{padding-inline:3px;font-size:11px}
+.page>.panel:not(.workspace-traffic),.page>.split>.panel{border-radius:17px}
+.page:not(#home) .panel h2{margin-block:0 12px}
+.page:not(#home) .panel .sectionhead h2{margin:0}
+.page:not(#home) .field input,.page:not(#home) .field textarea{min-width:0}
+.speedHero{background:radial-gradient(ellipse at 50% 0%,#008f792d,transparent 60%),var(--panel)}
+#traffic svg polyline{stroke-linejoin:round;stroke-linecap:round}
+body [hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:3px}
+@keyframes enter14{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes scan14{to{stroke-dashoffset:-28}}
+@keyframes queue14{0%,100%{opacity:.52}50%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ .view:not([hidden]){animation:enter14 var(--motion-normal) var(--motion-out) both}
+ .workspace-grid>.panel,.workspace-traffic{animation:enter14 var(--motion-normal) var(--motion-out) both}
+ .workspace-map{animation-delay:25ms!important}.workspace-session{animation-delay:55ms!important}.workspace-traffic{animation-delay:65ms!important}
+ .workspace-profile,.session-actions button,.tile-icon,.workspace-link,.workspace-session .power{transition:background var(--motion-fast),box-shadow var(--motion-normal),border-color var(--motion-fast),color var(--motion-fast)}
+ .workspace-session .power:active{scale:.95}
+ .workspace-map[data-state=checking] .route-line{animation:scan14 1.1s linear infinite}
+ .workspace-map[data-state=checking] .node-outer.middle{animation:queue14 1.6s ease-in-out infinite}
+ .workspace-session[data-state=checking] .powerbox:before{animation:queue14 1.6s ease-in-out infinite}
+ dialog[open]{animation:enter14 170ms var(--motion-out) both}
+}
+@media(min-width:701px) and (max-width:1230px){
+ .shell,body.compact .shell{grid-template-columns:68px minmax(0,1fr)}.rail{padding:12px 7px}
+ .rail .brand .falcon-h,.rail .brand small,.nav button span:not(.ico),.railfoot .small,.railfoot button span:not(.ico){display:none!important}
+ .rail .brand .falcon-symbol{display:block}.rail .brand{justify-items:center}.nav button,.brand{justify-content:center}.nav button.active:after{display:none}
+}
+@media(max-width:940px){
+ .workspace-grid{grid-template-columns:1fr 1fr}
+ .workspace-profiles{grid-row:2;grid-column:1/-1}
+ #recentList{grid-template-columns:repeat(2,minmax(0,1fr));max-height:181px}
+ .workspace-map,.workspace-session{grid-row:1}
+ .workspace-traffic{grid-template-columns:1fr 1fr 1fr}
+ .workspace-traffic .row{grid-column:1/-1}
+ .network-scene{min-height:145px}
+}
+@media(max-width:700px){
+ .shell,body.compact .shell{display:block}.top .row{justify-content:flex-start}.main,body.compact .main{padding:14px 12px 77px}
+ .mobileBrand .falcon-h{width:146px}.nav button.active:after{display:none}
+ .workspace-grid{grid-template-columns:1fr;gap:10px}
+ .workspace-session{grid-row:1;grid-column:1}.workspace-map{grid-row:2;grid-column:1}.workspace-profiles{grid-row:3;grid-column:1}
+ .workspace-session .powerbox,body.compact .workspace-session .powerbox{min-height:101px}.workspace-session .power{width:58px;height:58px;min-width:58px}
+ .workspace-session .powerbox:before{width:98px;height:98px}
+ .workspace-grid>.panel{padding:13px}.workspace-traffic{padding:10px;gap:7px;grid-template-columns:1fr 1fr}
+ .workspace-traffic>div:first-child,.workspace-traffic .row{grid-column:1/-1}
+ .workspace-amount{padding-inline-start:7px}.workspace-amount strong{font-size:15px}
+ .network-scene{min-height:150px;aspect-ratio:1.8}
+ #recentList{grid-template-columns:1fr}
+}
+body.compact .workspace-grid{grid-template-columns:1fr}
+body.compact .workspace-session{grid-row:1;grid-column:1}
+body.compact .workspace-map{grid-row:2;grid-column:1}
+body.compact .workspace-profiles{grid-row:3;grid-column:1}
+body.compact .workspace-traffic{grid-template-columns:1fr 1fr}
+body.compact .workspace-traffic>div:first-child,body.compact .workspace-traffic .row{grid-column:1/-1}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+.sub-link-field{display:flex;gap:7px}.sub-link-field input{min-width:0}.sub-link-field button{white-space:nowrap;flex-shrink:0}
+#subForm .row{margin-top:11px}.sub-result15[data-error]{color:var(--danger)}.sub-result15:not([data-error]){color:var(--accent)}
+.app-access15 h2{margin:0}.app-access15:focus{outline:2px solid var(--focus-ring,var(--accent));outline-offset:3px}
+
+.route16 .route-cols16{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:10px;margin:12px 0}
+.route16 .route-cols16>section{min-width:0;background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:12px}
+.route16 h3{margin:0}.route16 textarea{resize:vertical;min-height:88px}
+.route-add16{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1fr);align-items:end;gap:6px}
+.route-add16>button{justify-self:start}
+.route-add16 select,.route-add16 input{min-width:0}
+.route-list16{list-style:none;padding:0;display:grid;gap:6px}
+.route-row16{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:7px;align-items:center;padding:6px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.route-row16 bdi{overflow-wrap:anywhere;min-width:0}.route-row16 .row{justify-content:end}.route-row16 button{min-height:34px;padding:4px 8px}
+#routeStatus16[data-error]{color:var(--danger)}
+@media(max-width:980px){.route16 .route-cols16{grid-template-columns:1fr}}
+@media(max-width:480px){.route-add16{grid-template-columns:1fr 1fr}.route-row16{grid-template-columns:auto minmax(0,1fr)}.route-row16 .row{grid-column:1/-1}}
+
+.route-diag161{display:grid;gap:12px;margin-top:12px}
+.route-diag161 .row{padding-block-end:3px}
+.route-diag161 .row button{white-space:normal;line-height:1.55}
+.route-result161{display:flex;align-items:center;gap:9px;padding:10px 11px;background:var(--panel2);border:1px solid var(--line);border-radius:11px}
+.route-result161 strong,.route-result161 .small{display:block}
+.route-result161[data-probe=verified] strong{color:var(--accent)}
+.route-result161[data-probe=failed] strong{color:var(--danger)}
+.probe-indicator161{width:9px;height:9px;border-radius:50%;background:var(--muted);flex:none}
+.route-result161[data-probe=verified] .probe-indicator161{background:var(--accent)}
+.route-result161[data-probe=failed] .probe-indicator161{background:var(--danger)}
+.route-result161[data-probe=checking] .probe-indicator161{background:var(--accent)}
+@media(prefers-reduced-motion:no-preference){.route-result161[data-probe=checking] .probe-indicator161{animation:queue14 1.3s ease-in-out infinite}}
+.route-metrics161{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0}
+.route-metrics161>div{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:7px 8px;overflow-wrap:anywhere;min-width:0}
+.route-metrics161 dt{font-size:11px;color:var(--muted)}
+.route-metrics161 dd{margin:0;font-size:12px;font-weight:650;font-variant-numeric:tabular-nums}
+.route-metrics161 dd[dir=ltr]{text-align:start}
+.route-diag-note161{margin:0;font-size:11px;line-height:1.65}
+#route16{scroll-margin-block-start:12px}
+.brand-credit{margin-top:12px;display:grid;grid-template-columns:52px minmax(0,1fr);align-items:start;gap:12px}.brand-credit img{width:52px;height:52px;border-radius:12px;display:block}.brand-credit h2{margin:0;font-size:1.04rem}.brand-credit p{margin:4px 0}.brand-credit .small{overflow-wrap:anywhere}
+</style></head><body><div class="shell"><aside class="rail"><div class="brand" role="img" aria-label="RealVPNX Falcon">
+<img class="falcon-h falcon-reverse" src="/brand/horizontal_white.svg" alt="">
+<img class="falcon-h falcon-main" src="/brand/horizontal_black.svg" alt="">
+<img class="falcon-symbol" src="/brand/RealVPNX.ico" alt="">
+<small>FALCON · 1.6.3</small></div><nav class="nav" id="nav"></nav><div class="railfoot"><div class="small" data-t="localNote"></div><button id="exit"><span class="ico" data-icon="exit"></span><span data-t="exit"></span></button></div></aside><main class="main"><header class="top"><div class="mobileBrand" role="img" aria-label="RealVPNX Falcon"><img class="falcon-h falcon-reverse" src="/brand/horizontal_white.svg" alt=""><img class="falcon-h falcon-main" src="/brand/horizontal_black.svg" alt=""></div><div><h1 id="title"></h1><p id="subtitle"></p></div><div class="row"><span class="tag"><i class="dot" id="coreDot"></i> Xray <span id="coreText"></span></span><select id="windowSize" style="width:auto" aria-label="Window size"><option value="compact" data-t="compact">Compact</option><option value="standard" selected data-t="standard">Standard</option><option value="wide" data-t="wide">Wide</option></select><button id="lang">EN</button><button id="theme" title="Theme">◐</button><button id="exitCompact" class="compactExit"><span class="ico" data-icon="exit"></span></button></div></header>
+<section class="view page" id="home" aria-labelledby="title">
+  <div class="workspace-grid">
+    <article class="panel workspace-profiles">
+      <div class="workspace-head"><div class="crumb"><span class="ico" data-icon="servers"></span><span data-t="profileLibrary"></span></div><div class="sectionhead"><h2 data-t="profiles"></h2><button id="homeImport" class="tile-icon" type="button" aria-label="Import" title="Import"><span class="ico" data-icon="plus"></span></button></div></div>
+      <label class="workspace-search"><span class="ico" data-icon="search"></span><input id="homeSearch" type="search" data-ph="searchProfiles" autocomplete="off"></label>
+      <div class="workspace-list-heading"><span data-t="available"></span><strong id="count">0</strong></div>
+      <div id="recentList" aria-live="polite"></div>
+      <button id="manageProfile" class="workspace-link" data-t="manageProfile"></button>
+    </article>
+    <article class="panel workspace-map" id="workspaceMap" data-state="idle">
+      <div class="workspace-head"><div class="crumb"><span class="ico" data-icon="route"></span><span data-t="workspaceTag"></span></div><h2 data-t="workspaceMap"></h2><p data-t="workspaceCopy"></p></div>
+      <div class="route-diag161">
+        <div class="route-result161" id="routeProbeState161" data-probe="untested">
+          <span class="probe-indicator161" aria-hidden="true"></span>
+          <div><span class="small" data-t="probeResult161"></span><strong id="routeProbeLabel161" role="status">—</strong></div>
+        </div>
+        <dl class="route-metrics161">
+          <div><dt data-t="latency"></dt><dd id="lastLatency">—</dd></div>
+          <div><dt data-t="probeTime161"></dt><dd id="routeProbeTime161">—</dd></div>
+          <div><dt data-t="proxyMode"></dt><dd id="modeLabel">—</dd></div>
+          <div><dt data-t="probeTarget161"></dt><dd dir="ltr">www.gstatic.com</dd></div>
+        </dl>
+        <p class="small route-diag-note161" data-t="probeScope161"></p>
+        <div class="row"><button id="routeVerify161" class="primary" data-t="probeRun161" disabled></button><button id="routeOpen161" data-t="probeSettings161"></button></div>
+      </div>
+    </article>
+    <article class="panel workspace-session" id="workspaceSession" data-state="idle">
+      <div class="workspace-head"><div class="crumb"><span class="ico" data-icon="power"></span><span data-t="sessionLabel"></span></div><h2 id="connTitle"></h2>
+      <span class="tag statuspill" id="statusPill" data-state="idle"><img class="falcon-status" id="statusIcon" src="/brand/disconnected.svg" alt=""><i class="dot" id="connDot"></i><span id="connBadge" role="status"></span></span></div>
+      <div class="powerbox"><button class="power" id="power" aria-label="Connect / disconnect"><span class="ico" data-icon="power"></span></button><span class="small session-time" id="elapsed" dir="ltr">00:00:00</span></div>
+      <div class="session-profile"><span class="small" data-t="profileRoute"></span><p id="activeName" dir="auto"></p></div>
+      <div class="session-actions"><button class="primary" id="connect"></button><button id="quick" class="quick" data-t="quick"></button><button id="verify" data-t="verify"></button><button id="cancelQuick" data-t="cancel" hidden></button></div>
+      <div id="progress" class="small session-help" role="status" aria-live="polite"></div><div id="connectHelp" aria-live="polite" class="small session-help"></div>
+    </article>
+  </div>
+  <div class="panel workspace-traffic">
+    <div><div class="crumb"><span class="ico" data-icon="traffic"></span><span data-t="transferSummary"></span></div><span class="small" data-t="transferHint"></span></div>
+    <div class="workspace-amount"><span class="small" data-t="down"></span><strong id="homeDown" dir="ltr">—</strong></div>
+    <div class="workspace-amount"><span class="small" data-t="up"></span><strong id="homeUp" dir="ltr">—</strong></div>
+    <div class="row"><button id="openTraffic" data-t="traffic"></button><button id="openSubs" data-t="subLink"></button><button id="openAppAccess" data-t="appAccessShort"></button></div>
+  </div>
+  <div class="small app-disclaimer" data-t="scope"></div>
+</section>
+<section class="view page" id="servers" hidden><div class="panel"><div class="sectionhead"><h2 data-t="profiles"></h2><div class="row"><button class="primary" id="add" data-t="import"></button><button id="backup" data-t="backup"></button><button id="restoreBackup" data-t="restoreBackup"></button><input type="file" id="backupFile" accept=".json" hidden></div></div><div class="row"><input class="search" id="search" data-ph="search"><select id="filter" style="max-width:160px"><option value="" data-t="all"></option><option>vless</option><option>vmess</option><option>trojan</option><option>shadowsocks</option><option value="socks">SOCKS5</option><option value="http">HTTP / HTTPS</option></select><button id="testAll" data-t="testAll"></button></div><div class="row controls"><select id="groupFilter"><option value="">All groups</option></select><select id="sort"><option value="default" data-t="all"></option><option value="name" data-t="name"></option><option value="latency" data-t="latency"></option></select><button id="favOnly" data-t="favorites"></button><button id="selectAll" data-t="selectAll"></button><button id="bulkGroup" data-t="group"></button><button id="bulkDelete" class="danger" data-t="delete"></button><span id="markedCount" class="small"></span></div><div class="row controls" id="activeSubFilter" hidden><span class="tag" id="activeSubName"></span><button id="clearSubFilter" data-t="clearSub"></button></div><div id="serverList"></div></div></section>
+<section class="view page" id="subscriptions" hidden><div class="split">
+ <div class="panel"><div class="sectionhead"><h2 data-t="newSub"></h2></div>
+ <form id="subForm" novalidate><div class="field"><label for="subName" data-t="subOptionalName"></label><input id="subName" maxlength="96" autocomplete="off"></div>
+ <div class="field"><label for="subURL" data-t="subURL"></label><div class="sub-link-field"><input id="subURL" type="password" class="ltr" spellcheck="false" autocomplete="off" placeholder="https://…"><button type="button" id="subReveal" data-t="subShow" aria-pressed="false"></button></div></div>
+ <label class="check"><input type="checkbox" id="subViaProxy"><span data-t="subViaProxy"></span></label>
+ <div class="row"><button type="submit" class="primary" id="subAdd" data-t="subAdd"></button><button type="button" id="subManual" data-t="subManual"></button></div>
+ <p class="small" data-t="subHint15"></p><p class="small sub-result15" id="subResult" role="status" hidden></p></form></div>
+ <div class="panel"><div class="sectionhead"><h2 data-t="subscriptions"></h2><button id="refreshAll" data-t="refreshAll"></button></div><div id="subsList"></div></div></div></section>
+<section class="view page" id="traffic" hidden><div class="panel speedHero"><div class="sectionhead"><h2 data-t="speed"></h2><span class="tag">Cloudflare · HTTPS</span></div><div class="speedDial"><span class="small" data-t="downSpeed"></span><strong id="speedDown">—</strong><span class="small">Mbps</span></div><div class="grid"><div class="metric"><span class="small" data-t="upSpeed"></span><strong id="speedUp">—</strong></div><div class="metric"><span class="small" data-t="latency"></span><strong id="speedPing">—</strong></div><div class="metric"><span class="small" data-t="testData"></span><strong>7 MB</strong></div></div><button id="speedStart" class="primary" data-t="startSpeed"></button><p class="small" data-t="speedHint"></p></div><div class="grid"><div class="panel metric"><span class="small" data-t="down"></span><strong id="totalDown">—</strong><span id="sessionDown" class="small"></span></div><div class="panel metric"><span class="small" data-t="up"></span><strong id="totalUp">—</strong><span id="sessionUp" class="small"></span></div><div class="panel metric"><span class="small" data-t="total"></span><strong id="totalBytes">—</strong><button id="resetTraffic" data-t="reset"></button></div></div><div class="panel"><div class="sectionhead"><h2 data-t="live"></h2><span class="small" id="statsState"></span></div><svg id="trafficChart" viewBox="0 0 600 130" style="width:100%;height:130px" role="img"><path d="M0 30H600M0 75H600M0 120H600" stroke="var(--line)" fill="none"/><polyline id="downLine" fill="none" stroke="var(--accent)" stroke-width="3"/><polyline id="upLine" fill="none" stroke="var(--accent2)" stroke-width="3"/></svg><div class="row"><span id="downRate" style="color:var(--accent)">↓ —</span><span id="upRate" style="color:var(--accent2)">↑ —</span></div></div></section><section class="view page" id="settings" hidden><div class="split"><div class="panel"><h2 data-t="connection"></h2><div class="field"><label data-t="proxyMode"></label><select id="mode"><option value="system" data-t="system"></option><option value="local" data-t="local"></option></select></div><div class="field"><label>HTTP · 127.0.0.1</label><input type="number" id="http" min="1024" max="65535"></div><div class="field"><label>SOCKS5 · 127.0.0.1</label><input type="number" id="socks" min="1024" max="65535"></div><label class="check"><input type="checkbox" id="bypass"><span data-t="bypass"></span></label><p class="small" data-t="scope"></p><button class="primary" id="save" data-t="save"></button> <button id="recover" data-t="recover"></button></div><div class="panel"><h2 data-t="coreManager"></h2><p class="small" data-t="coreHint"></p><div class="row"><button class="primary" id="coreInstall" data-t="coreInstall"></button><button id="manualCore" data-t="manualCore"></button><input id="coreFile" type="file" accept=".zip" hidden></div><p><span class="tag" id="coreStatus"></span></p><p class="warn" data-t="privacy"></p><p class="small" data-t="exitHint"></p></div></div><article class="panel app-access15" id="appAccess15" tabindex="-1">
+ <div class="sectionhead"><h2 data-t="appAccess"></h2><span class="tag" id="appAccessState"></span></div>
+ <p class="small" data-t="appAccessHint"></p>
+ <div class="row"><button class="primary" id="enableLocal15" data-t="enableLocal"></button><button id="launchEdge15" data-t="launchEdge"></button><button id="launchChrome15" data-t="launchChrome"></button></div>
+ <div class="row controls"><button id="copyHTTP15" data-t="copyHTTP"></button><button id="copySOCKS15" data-t="copySOCKS"></button></div>
+ <p class="small" data-t="appAccessScope"></p><p class="small" id="appAccessResult" role="status"></p>
+</article><article class="panel route16" id="route16" tabindex="-1">
+ <div class="sectionhead"><h2 data-t="routeTitle16"></h2><span class="tag" id="routeBadge16"></span></div>
+ <p class="small" data-t="routeScope16"></p>
+ <div class="route-cols16">
+  <section><h3 data-t="routeRules16"></h3><p class="small" data-t="routeOrder16"></p><p class="small" data-t="routeGeoHelp16"></p>
+   <div id="routeRows16"></div>
+   <div class="route-add16"><label class="field"><span data-t="routeMatch16"></span><select id="routeKind16"><option value="full" data-t="routeExact16"></option><option value="domain" data-t="routeSuffix16"></option><option value="cidr">IP / CIDR</option><option value="geosite">Geosite</option><option value="geoip">GeoIP</option></select></label>
+   <label class="field"><span data-t="routeTarget16"></span><input id="routeMatch16" class="ltr" spellcheck="false" maxlength="253" placeholder="example.com"></label>
+   <label class="field"><span data-t="routeAction16"></span><select id="routeAction16"><option value="proxy" data-t="routeProxy16"></option><option value="direct" data-t="routeDirect16"></option><option value="block" data-t="routeBlock16"></option></select></label>
+   <button id="routeAdd16" data-t="routeAdd16"></button></div>
+  </section>
+  <section><h3 data-t="routeDNS16"></h3><label class="field"><span data-t="routeStrategy16"></span><select id="routeStrategy16"><option value="AsIs" data-t="routeAsIs16"></option><option value="IPIfNonMatch" data-t="routeOnMiss16"></option><option value="IPOnDemand" data-t="routeDemand16"></option></select></label>
+    <label class="field"><span data-t="routeResolvers16"></span><textarea id="routeDNS16" class="ltr" rows="3" maxlength="1230" spellcheck="false" placeholder="https://resolver.example/dns-query"></textarea></label>
+    <p class="small" data-t="routeDNSHelp16"></p>
+  </section>
+ </div>
+ <div class="row"><button id="routeSave16" class="primary" data-t="routeSave16"></button><button id="routeRevert16" data-t="routeRevert16"></button></div>
+ <p class="small" role="status" id="routeStatus16"></p>
+</article><article class="panel brand-credit" id="aboutFalcon" aria-labelledby="aboutFalconTitle">
+<img src="/brand/real-labs-34b-07.png" alt="Real Labs" width="52" height="52"><div><h2 id="aboutFalconTitle" data-t="aboutFalconTitle"></h2><p><strong dir="ltr">Real Labs</strong> · <bdi dir="ltr">Falcon 1.6.3</bdi></p><p><span data-t="aboutFalconCreator"></span> <bdi data-t="aboutFalconName"></bdi></p><p class="small" data-t="aboutFalconNote"></p></div></article></section>
+<section class="view page" id="logs" hidden><div class="panel"><div class="sectionhead"><h2 data-t="logs"></h2><button id="copyLogs" data-t="copy"></button></div><pre id="logText"></pre></div></section></main></div><dialog id="importDialog"><div class="sectionhead"><h2 data-t="import"></h2><button id="closeDialog">×</button></div><p class="small" data-t="importHint"></p><p class="small" data-t="upstreamHint15"></p><textarea id="importText" class="ltr" placeholder="vless://…&#10;vmess://…&#10;trojan://…&#10;ss://…&#10;socks5://…&#10;https-proxy://…"></textarea><div class="row" style="margin-top:12px"><button class="primary" id="doImport" data-t="import"></button><button id="paste" data-t="paste"></button><button id="fileImport" data-t="file"></button><input type="file" id="importFile" accept=".txt,.json,.conf" hidden></div></dialog><div id="toast" class="toast" role="status" hidden></div><dialog id="editDialog"><h2 data-t="edit"></h2><input type="hidden" id="editID"><textarea id="editText" class="ltr"></textarea><div class="row"><button class="primary" id="saveEdit" data-t="save"></button><button id="closeEdit" data-t="cancel"></button></div></dialog><dialog id="subAutoDialog16"><form id="subAutoForm16">
+ <div class="sectionhead"><h2 data-t="autoSubTitle16"></h2><button type="button" id="subAutoClose16" data-t="cancel"></button></div>
+ <p class="small" id="subAutoName16"></p>
+ <label class="field"><span data-t="autoInterval16"></span><select id="subAutoInterval16"><option value="0" data-t="autoOff16"></option><option value="15" data-t="auto15min16"></option><option value="30" data-t="auto30min16"></option><option value="60" data-t="auto1hr16"></option><option value="360" data-t="auto6hr16"></option><option value="1440" data-t="auto24hr16"></option></select></label>
+ <label class="check"><input id="subAutoVia16" type="checkbox"><span data-t="autoProxy16"></span></label>
+ <p class="small" data-t="autoSubHelp16"></p>
+ <button class="primary" type="submit" id="subAutoSave16" data-t="save"></button>
+</form></dialog><script>
+const $=x=>document.getElementById(x), key='__SESSION_KEY__';const icons={home:'<path d="M3 10 12 3l9 7v10H3z"/><path d="M9 20v-7h6v7"/>',servers:'<rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/>',subscriptions:'<path d="M20 7h-4a4 4 0 0 0-4 4v2a4 4 0 0 1-4 4H4M17 4l3 3-3 3M7 14l-3 3 3 3M4 7h4m8 10h4"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="m9 3-1 3-3 1-2 4 2 2v4l4 2 3-1 3 1 4-2v-4l2-2-2-4-3-1-1-3z"/>',logs:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',power:'<path d="M12 2v10M5.5 5.5a9 9 0 1 0 13 0"/>',exit:'<path d="M10 4H4v16h6M9 12h12m-4-4 4 4-4 4"/>'};const icon=n=>`<svg viewBox="0 0 24 24" aria-hidden="true">${icons[n]||icons.servers}</svg>`;
+const dict={en:{home:'Overview',servers:'Profiles',subscriptions:'Subscriptions',settings:'Settings',logs:'Activity',homeSub:'Your private connection workspace',serversSub:'Import and manage connection profiles',subscriptionsSub:'Keep provider feeds organized',settingsSub:'Configure your local proxy and engine',logsSub:'Connection and core events',localNote:'Local desktop workspace',exit:'Exit safely',ready:'Ready',missing:'Missing',connected:'Proxy running',disconnected:'Disconnected',connOn:'Local proxy is active',connOff:'Ready to connect',noSelection:'No profile selected',connect:'Connect',disconnect:'Disconnect',verify:'Verify connection',profiles:'Profiles',proxyMode:'Proxy mode',latency:'HTTPS response',recent:'Available profiles',import:'Import profiles',scope:'System proxy affects proxy-aware apps only; this is not a full-device TUN VPN.',backup:'Export backup',restoreBackup:'Restore backup',restoreConfirm:'Replace all saved profiles, subscriptions and settings with this backup?',search:'Search profiles…',all:'All protocols',testAll:'Test visible',select:'Select',active:'Selected',test:'TCP test',rename:'Rename',delete:'Delete',copy:'Copy',empty:'No profiles yet. Import a configuration to get started.',newSub:'Add subscription',name:'Name',subURL:'HTTPS subscription URL',subAdd:'Add & fetch',subHint:'Refresh adds new unique links; old profiles are retained. Requests use direct internet.',refresh:'Refresh',connection:'Connection settings',system:'System proxy',local:'Local proxy only',bypass:'Bypass private IP ranges',save:'Save settings',recover:'Restore previous proxy',coreManager:'Xray engine',coreHint:'Download the official Windows x64 core from GitHub with SHA-256 verification, or choose a trusted official ZIP manually.',coreInstall:'Install / update core',manualCore:'Choose ZIP',privacy:'Profiles, subscription URLs and exports contain secrets and are stored locally without encryption. Keep them private. TLS certificate validation is enforced for parsed links.',exitHint:'Use Exit safely to disconnect and restore your previous Windows proxy. Closing the window triggers an idle shutdown after about two minutes.',importHint:'Paste share links (one per line), a base64 subscription list or one Xray outbound JSON. Full JSON imports extract only the first non-direct outbound.',paste:'Paste',file:'Open file',busy:'Working…',saved:'Saved',done:'Done',invalid:'Invalid',added:'Added',confirmDelete:'Delete this item?',confirmExit:'Disconnect and exit?',manualConfirm:'Only install a ZIP obtained from the official Xray release page. Manual ZIPs are not automatically checksum-verified. Continue?',backupConfirm:'Backup includes credentials in plain text. Continue?',noSubs:'No subscriptions yet.',testing:'Testing…'},fa:{home:'داشبورد',servers:'کانفیگ‌ها',subscriptions:'اشتراک‌ها',settings:'تنظیمات',logs:'گزارش فعالیت',homeSub:'مرکز مدیریت اتصال خصوصی شما',serversSub:'وارد کردن و مدیریت کانفیگ‌ها',subscriptionsSub:'مدیریت لینک‌های اشتراک',settingsSub:'پیکربندی پراکسی و هسته اتصال',logsSub:'رویدادهای اتصال و هسته',localNote:'محیط مدیریت محلی',exit:'خروج امن',ready:'آماده',missing:'نصب نشده',connected:'پراکسی فعال',disconnected:'قطع اتصال',connOn:'پراکسی محلی فعال است',connOff:'آماده اتصال',noSelection:'کانفیگی انتخاب نشده است',connect:'اتصال',disconnect:'قطع اتصال',verify:'آزمون اتصال واقعی',profiles:'کانفیگ‌ها',proxyMode:'حالت پراکسی',latency:'زمان پاسخ HTTPS',recent:'کانفیگ‌های موجود',import:'افزودن کانفیگ',scope:'پراکسی سیستم فقط روی برنامه‌های سازگار اثر دارد؛ این حالت VPN سراسری TUN نیست.',backup:'خروجی پشتیبان',restoreBackup:'بازیابی پشتیبان',restoreConfirm:'همه کانفیگ‌ها، اشتراک‌ها و تنظیمات با فایل پشتیبان جایگزین شوند؟',search:'جستجوی کانفیگ…',all:'همه پروتکل‌ها',testAll:'تست موارد نمایان',select:'انتخاب',active:'انتخاب شده',test:'تست TCP',rename:'تغییر نام',delete:'حذف',copy:'کپی',empty:'هنوز کانفیگی وجود ندارد؛ برای شروع کانفیگ اضافه کنید.',newSub:'افزودن اشتراک',name:'نام',subURL:'لینک HTTPS اشتراک',subAdd:'افزودن و دریافت',subHint:'به‌روزرسانی فقط لینک‌های جدید را اضافه می‌کند؛ موارد قدیمی حفظ می‌شوند. دریافت با اینترنت مستقیم است.',refresh:'به‌روزرسانی',connection:'تنظیمات اتصال',system:'پراکسی سیستم',local:'فقط پراکسی محلی',bypass:'عبور مستقیم IPهای خصوصی',save:'ذخیره تنظیمات',recover:'بازیابی پراکسی قبلی',coreManager:'مدیریت هسته Xray',coreHint:'هسته رسمی ویندوز ۶۴ بیتی از GitHub با بررسی SHA-256 نصب می‌شود؛ یا فایل ZIP معتبر را دستی انتخاب کنید.',coreInstall:'نصب / به‌روزرسانی هسته',manualCore:'انتخاب ZIP',privacy:'کانفیگ‌ها، لینک اشتراک و فایل پشتیبان دارای اطلاعات محرمانه هستند و بدون رمزنگاری به‌صورت محلی ذخیره می‌شوند. اعتبارسنجی TLS برای لینک‌های تبدیل‌شده فعال است.',exitHint:'برای بازیابی پراکسی قبلی ویندوز از خروج امن استفاده کنید. با بستن پنجره پس از حدود دو دقیقه عدم فعالیت برنامه متوقف می‌شود.',importHint:'لینک‌ها را هرکدام در یک خط وارد کنید. لیست Base64 یا JSON یک outbound نیز پذیرفته می‌شود. از JSON کامل فقط اولین outbound غیرمستقیم استخراج می‌شود.',paste:'چسباندن',file:'انتخاب فایل',busy:'در حال پردازش…',saved:'ذخیره شد',done:'انجام شد',invalid:'نامعتبر',added:'افزوده شد',confirmDelete:'این مورد حذف شود؟',confirmExit:'اتصال قطع و برنامه بسته شود؟',manualConfirm:'فقط ZIP دریافت‌شده از صفحه رسمی Xray را نصب کنید. فایل دستی به‌صورت خودکار بررسی SHA-256 نمی‌شود. ادامه؟',backupConfirm:'فایل پشتیبان دارای اطلاعات محرمانه بدون رمزنگاری است. ادامه؟',noSubs:'هنوز اشتراکی وجود ندارد.',testing:'در حال تست…'}};
+Object.assign(dict.en,{aboutFalconTitle:'About RealVPNX Falcon',aboutFalconCreator:'Creator:',aboutFalconName:'Amir Mirbagheri',aboutFalconNote:'A Real Labs project. Take care before sharing profile details, URLs or activity from this device.'});
+Object.assign(dict.fa,{aboutFalconTitle:'دربارهٔ RealVPNX Falcon',aboutFalconCreator:'سازنده:',aboutFalconName:'امیر میرباقری',aboutFalconNote:'محصولی از Real Labs. پیش از اشتراک‌گذاری مشخصات پروفایل، نشانی‌ها یا گزارش فعالیت این دستگاه احتیاط کنید.'});
+let connectionIntent='', S=null, page='home',lang='fa',theme='dark',metrics={},busy=false,toastTimer;const t=k=>dict[lang][k]||k;const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));Object.assign(dict.en,{workspaceTag:'FALCON WORKSPACE',profileLibrary:'CONNECTION LIBRARY',available:'AVAILABLE PROFILES',workspaceMap:'Connection route',workspaceCopy:'See how your selected proxy routes the session.',localRoute:'This device',profileRoute:'Selected profile',verifyRoute:'HTTPS check',schematic:'Connection diagram only; no geographic location inferred.',sessionLabel:'ACTIVE SESSION',transferSummary:'TRANSFER TOTALS',transferHint:'Recorded by the local client',searchProfiles:'Search profiles',noMatches:'No matching profiles.',importShort:'Import profiles'});
+Object.assign(dict.fa,{workspaceTag:'محیط کار فالکون',profileLibrary:'کتابخانهٔ اتصال',available:'کانفیگ‌های موجود',workspaceMap:'مسیر اتصال',workspaceCopy:'مسیر کلی اتصال کانفیگ انتخاب‌شده را ببین.',localRoute:'این دستگاه',profileRoute:'کانفیگ انتخاب‌شده',verifyRoute:'بررسی HTTPS',schematic:'نمای شماتیک اتصال؛ نشان‌دهندهٔ موقعیت جغرافیایی نیست.',sessionLabel:'وضعیت نشست',transferSummary:'مجموع انتقال',transferHint:'ثبت‌شده در کلاینت محلی',searchProfiles:'جست‌وجوی کانفیگ',noMatches:'کانفیگ مطابق جست‌وجو پیدا نشد.',importShort:'ورود کانفیگ'});
+Object.assign(icons,{plus:'<path d="M12 5v14M5 12h14"/>',search:'<circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/>',route:'<circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18h3a3 3 0 0 0 3-3v-6a3 3 0 0 1 3-3h1"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8v.1"/>'});
+Object.assign(dict.en,{workspaceMap:'Connection diagnostics',workspaceCopy:'See the last end-to-end response check for this connection.',probeResult161:'HTTPS probe status',probeTime161:'Last checked',probeTarget161:'Probe endpoint',probeRun161:'Run HTTPS check',probeSettings161:'Routing settings',probeVerified161:'Verified · HTTP 204',probeFailed161:'HTTPS check failed',probeUntested161:'Not tested',probeChecking161:'Checking HTTPS…',probeScope161:'Uses the active local HTTP proxy under the current routing rules. A direct rule can bypass the upstream. This does not trace hops or check your public IP.',probeError161:'HTTPS check did not succeed. See Connection diagnostics.'});
+Object.assign(dict.fa,{workspaceMap:'عیب‌یابی اتصال',workspaceCopy:'نتیجهٔ آخرین بررسی پاسخ را برای همین اتصال ببینید.',probeResult161:'وضعیت بررسی HTTPS',probeTime161:'آخرین بررسی',probeTarget161:'مقصد بررسی',probeRun161:'اجرای بررسی HTTPS',probeSettings161:'تنظیمات مسیریابی',probeVerified161:'تأیید شد · HTTP 204',probeFailed161:'بررسی HTTPS ناموفق بود',probeUntested161:'آزمایش نشده',probeChecking161:'در حال بررسی HTTPS…',probeScope161:'بررسی از ورودی HTTP محلی و با قواعد فعلی انجام می‌شود. قاعدهٔ مستقیم می‌تواند پراکسی بالادست را دور بزند. این بخش مسیر گام‌به‌گام یا IP عمومی را بررسی نمی‌کند.',probeError161:'بررسی HTTPS موفق نبود. بخش عیب‌یابی اتصال را ببینید.'});
+function renderProbe161(){
+ const item=S.connected?S.httpsProbe:null;
+ const loading=S.connected&&(S.httpsChecking||connectionIntent==='verify'||connectionIntent==='connect'||(connectionIntent==='quick'&&S.progress==='verify'));
+ const status=loading?'checking':item?.status==='verified'?'verified':item?.status==='failed'?'failed':'untested';
+ const date=item?.checkedAt?new Date(item.checkedAt):null;
+ $('routeProbeState161').dataset.probe=status;
+ setText('routeProbeLabel161',t(({checking:'probeChecking161',verified:'probeVerified161',failed:'probeFailed161',untested:'probeUntested161'})[status]));
+ setText('lastLatency',status==='verified'&&Number.isFinite(item.responseMs)?new Intl.NumberFormat(lang==='fa'?'fa-IR':'en-US').format(item.responseMs)+' ms':'—');
+ setText('routeProbeTime161',date&&Number.isFinite(date.valueOf())?date.toLocaleString(lang==='fa'?'fa-IR':'en-US',{dateStyle:'short',timeStyle:'medium'}):'—');
+ $('routeVerify161').disabled=!S.connected||busy||S.busy||!!S.httpsChecking;
+}
+async function verifyRoute161(){if(!S?.connected||busy||S.busy||S.httpsChecking)return;await act('verify');}
+const nav=['home','servers','subscriptions','traffic','settings','logs'];function toast(s,err=false){$('toast').textContent=s;$('toast').className='toast'+(err?' err':'');$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,5200)}async function api(action,data,raw){let opts={headers:{'X-RealVPNX':key}};if(data!==undefined||raw){opts.method='POST';opts.body=raw||JSON.stringify(data);if(!raw)opts.headers['Content-Type']='application/json'}const r=await fetch('/api/'+action,opts),j=await r.json();if(!r.ok)throw Error(j.error||r.status);return j}function translate(){document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';document.body.classList.toggle('light',theme==='light');$('lang').textContent=lang==='fa'?'EN':'FA';$('theme').setAttribute('aria-label',t('themeLabel'));$('exitCompact').setAttribute('aria-label',t('exit'));$('exitCompact').title=t('exit');$('search').setAttribute('aria-label',t('search'));document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));document.querySelectorAll('[data-ph]').forEach(e=>e.placeholder=t(e.dataset.ph));$('nav').innerHTML=nav.map(n=>`<button data-page="${n}" aria-label="${t(n)}" aria-current="${page===n?'page':'false'}" title="${t(n)}" class="${page===n?'active':''}"><span class="ico">${icon(n)}</span><span>${t(n)}</span></button>`).join('');$('title').textContent=t(page);$('subtitle').textContent=t(page+'Sub');document.querySelectorAll('[data-icon]').forEach(e=>e.innerHTML=icon(e.dataset.icon))}function go(n){if(n===page)return;page=n;window.scrollTo(0,0);nav.forEach(x=>$(x).hidden=x!==n);translate();if(n==='settings'){fillSettings();routeLoad16();}render()}function list(){let q=$('search').value.toLowerCase(),f=$('filter').value;return S.profiles.filter(p=>(!f||p.protocol===f)&&[p.name,p.host,p.group,p.protocol].join(' ').toLowerCase().includes(q))}function rows(ps,full){if(!ps.length)return `<div class="empty">${t('empty')}</div>`;return ps.map(p=>`<div class="server"><span class="servericon"><span class="ico">${icon('servers')}</span></span><div class="servermain"><b>${esc(p.name)}</b><small>${esc(p.protocol.toUpperCase())} · ${esc(p.host)}${p.port?':'+p.port:''}${p.group?' · '+esc(p.group):''}</small></div>${metrics[p.id]!==undefined?`<span class="tag">${esc(metrics[p.id])}</span>`:''}${S.selected===p.id?`<span class="selected">● ${t('active')}</span>`:`<button data-act="select" data-id="${p.id}">${t('select')}</button>`}<button data-act="test" data-id="${p.id}">${t('test')}</button>${full?`<button data-act="rename" data-id="${p.id}">${t('rename')}</button><button data-act="export" data-id="${p.id}">${t('copy')}</button><button class="danger" data-act="delete" data-id="${p.id}">${t('delete')}</button>`:''}</div>`).join('')}function swapHTML(id,html){let el=$(id);if(el.__rvMarkup!==html){el.innerHTML=html;el.__rvMarkup=html;}}
+function setText(id,value){let el=$(id);if(el.textContent!==String(value))el.textContent=value;}
+function renderWorkspaceProfiles(){if(!S||page!=='home')return;
+  const query=$('homeSearch').value.trim().toLocaleLowerCase();
+  const options=S.profiles.filter(p=>!query||[p.name,p.protocol,p.host,p.group].join(' ').toLocaleLowerCase().includes(query));
+  const visible=options.slice(0,6);
+  const html=visible.map(p=>{const sel=S.selected===p.id;
+    return '<button class="workspace-profile" type="button" data-workspace-select="'+esc(p.id)+'" aria-pressed="'+sel+'"'+(sel||busy||S.busy||S.connected?' disabled':'')+'><span><strong dir="auto">'+esc(p.name)+'</strong><small dir="auto">'+esc([p.protocol.toUpperCase(),p.group].filter(Boolean).join(' · '))+'</small></span><i aria-hidden="true"></i></button>'}).join('')
+    || '<p class="empty">'+esc(t(query?'noMatches':'empty'))+'</p>';
+  swapHTML('recentList',html);
+}
+function render(){if(!S)return;let p=S.profiles.find(p=>p.id===S.selected);$('coreDot').classList.toggle('on',S.core);$('coreText').textContent=t(S.core?'ready':'missing');$('coreStatus').textContent=t(S.busy?'busy':S.core?'ready':'missing');$('coreInstall').disabled=S.busy||S.connected;$('exit').disabled=S.busy;$('manualCore').disabled=S.busy||S.connected;$('connDot').classList.toggle('on',S.connected);let pending=connectionIntent, stage=pending?'checking':S.connected?(S.verified?'verified':'warning'):'idle';
+const mark={checking:'connecting',verified:'connected',warning:'error',idle:'disconnected'}[stage];
+for(const id of ['statusPill','workspaceMap','workspaceSession']){if($(id).dataset.state!==stage)$(id).dataset.state=stage;}
+const src='/brand/'+mark+'.svg';
+if($('statusIcon').getAttribute('src')!==src)$('statusIcon').setAttribute('src',src);
+setText('connBadge',t(pending==='disconnect'?'disconnecting':pending==='verify'?'probeChecking161':pending?'connecting':S.connected?(S.httpsChecking?'probeChecking161':S.verified?'verified':'connected'):'disconnected'));
+setText('connTitle',t(S.connected?'connOn':'connOff'));$('homeSearch').setAttribute('aria-label',t('searchProfiles'));$('homeImport').setAttribute('aria-label',t('importShort'));$('homeImport').title=t('importShort');
+$('activeName').textContent=p?p.name+' · '+p.protocol.toUpperCase():t('noSelection');$('connect').textContent=t(S.connected?'disconnect':'connect');$('power').classList.toggle('on',S.connected);$('power').setAttribute('aria-label',t(S.connected?'disconnect':'connect'));$('power').setAttribute('aria-pressed',String(S.connected));$('connect').disabled=busy||S.busy;$('power').disabled=$('connect').disabled;$('verify').disabled=!S.connected||S.busy||S.httpsChecking||busy;$('elapsed').textContent=new Date(S.elapsed*1000).toISOString().slice(11,19);$('count').textContent=S.profiles.length;$('modeLabel').textContent=t(S.settings.mode);renderProbe161();renderWorkspaceProfiles();if(page==='servers')swapHTML('serverList',rows(list(),true));if(page==='subscriptions')swapHTML('subsList',S.subs.length?S.subs.map(s=>`<div class="server"><div class="servermain"><b>${esc(s.name)}</b><small>${s.count||0} · ${esc(s.updated||'—')}</small><small dir="auto">${esc(autoSubSummary16(s))}</small></div><button data-act="subauto16" data-id="${esc(s.id)}">${t('autoSub16')}</button><button data-act="subbrowse15" data-id="${esc(s.id)}">${t('browseSub')}</button><button data-act="subrefresh" data-id="${esc(s.id)}">${t('refresh')}</button><button class="danger" data-act="subdelete" data-id="${s.id}">${t('delete')}</button></div>`).join(''):`<div class="empty">${t('noSubs')}</div>`);if(page==='logs')setText('logText',(S.logs||[]).join('\n')||'—')}function fillSettings(){if(!S)return;$('mode').value=S.settings.mode;$('http').value=S.settings.http;$('socks').value=S.settings.socks;$('bypass').checked=S.settings.bypass}let refreshID=0,appliedRefresh=0;async function refresh(){const id=++refreshID,next=await api('state');if(id<appliedRefresh)return;appliedRefresh=id;S=next;if(lang!==S.settings.lang||theme!==S.settings.theme){lang=S.settings.lang;theme=S.settings.theme;translate()}render()}async function act(a,d={},raw){if(busy)return null;try{busy=true;connectionIntent=['connect','disconnect','quick','verify'].includes(a)?a:'';render();let j=await api(a,d,raw);await refresh();if(j.added!==undefined)toast(`${t(a==='subadd'||a==='subrefresh'?'subAccepted':'added')}: ${j.added} · ${t('invalid')}: ${j.invalid}`);else if(a==='appbrowser15')toast(t('browserOpened'));else if(a!=='test'&&a!=='verify'&&a!=='export'&&a!=='backup')toast(t('done'));return j}catch(e){const msg=message15(e.message);if(a==='verify'){try{await refresh()}catch{}toast(t('probeError161'),true)}else if(a==='subadd'||a==='subrefresh')subStatus15(msg,true);else toast(msg,true);return null}finally{busy=false;connectionIntent='';render()}}async function toggle(){if(!S||busy||S.busy)return;if(!S.connected&&!S.core){go('settings');toast(t('needCore'),true);return}if(!S.connected&&!S.selected){go('servers');$('importDialog').showModal();return}let j=await act(S.connected?'disconnect':'connect');if(j?.warning)toast(t('verifyFail'),true);render()}async function test(id){metrics[id]=t('testing');render();try{let j=await api('test',{id});metrics[id]=j.ms+' ms'}catch(e){metrics[id]='—';toast(e.message,true)}render()}
+$('nav').onclick=e=>{let n=e.target.closest('[data-page]');if(n)go(n.dataset.page)};document.addEventListener('click',async e=>{let b=e.target.closest('[data-act]');if(!b||!S||busy||S.busy)return;let a=b.dataset.act,id=b.dataset.id;if(a==='subauto16'){openAutoSub16(id);return}if(a==='subbrowse15'){browseSub15(id);return}if(a==='subrefresh'){await changeSub15('subrefresh',{id});return}if(a==='test'){await test(id);return}if(a==='delete'||a==='subdelete'){if(!confirm(t('confirmDelete')))return}if(a==='rename'){let p=S.profiles.find(p=>p.id===id),name=prompt(t('name'),p.name);if(name)await act(a,{id,name});return}if(a==='edit'){let j=await api('export',{id});$('editID').value=id;$('editText').value=j.text||'';$('editDialog').showModal();return}if(a==='favorite'){await act(a,{id});return}if(a==='export'){let j=await act(a,{id});if(j?.text){try{await navigator.clipboard.writeText(j.text);toast(t('done'))}catch{prompt(t('copy'),j.text)}}return}await act(a,{id})});$('connect').onclick=$('power').onclick=toggle;$('verify').onclick=()=>verifyRoute161();$('routeVerify161').onclick=()=>verifyRoute161();$('routeOpen161').onclick=()=>{go('settings');const dest=$('route16');dest.focus({preventScroll:true});dest.scrollIntoView({block:'start'});};$('search').oninput=$('filter').onchange=render;$('testAll').onclick=async()=>{let ps=list();for(let i=0;i<ps.length;i+=5)await Promise.all(ps.slice(i,i+5).map(p=>test(p.id)))};$('homeImport').onclick=$('add').onclick=()=>$('importDialog').showModal();$('closeDialog').onclick=()=>$('importDialog').close();$('paste').onclick=async()=>{try{$('importText').value+=await navigator.clipboard.readText()}catch{toast(t('paste'),true)}};$('fileImport').onclick=()=>$('importFile').click();$('importFile').onchange=async e=>{let f=e.target.files[0];if(f&&f.size<=8*1024*1024)$('importText').value=await f.text();else toast('File too large',true)};$('doImport').onclick=async()=>{let text=$('importText').value.trim();if(/^https:\/\/[^\s]+$/i.test(text)){viewSubscriptionInput15(text);return}let j=await act('import',{text});if(j&&j.added){$('importText').value='';$('importDialog').close();go('servers')}};$('subForm').onsubmit=async e=>{e.preventDefault();const url=$('subURL').value.trim();if(!url){subStatus15(t('subNeedURL'),true);$('subURL').focus();return}const result=await changeSub15('subadd',{name:$('subName').value.trim(),url});if(result){$('subName').value='';$('subURL').value='';hideSub15();if(result.subId)browseSub15(result.subId);}};$('save').onclick=async()=>{await act('settings',{settings:{...S.settings,mode:$('mode').value,http:+$('http').value,socks:+$('socks').value,bypass:$('bypass').checked}})};$('recover').onclick=()=>act('recover');$('coreInstall').onclick=()=>act('coreinstall');$('manualCore').onclick=()=>{if(confirm(t('manualConfirm')))$('coreFile').click()};$('coreFile').onchange=async e=>{let f=e.target.files[0];if(f)await act('corefile',{},f);e.target.value=''};$('lang').onclick=()=>act('settings',{settings:{...S.settings,lang:lang==='fa'?'en':'fa'}});$('theme').onclick=()=>act('settings',{settings:{...S.settings,theme:theme==='dark'?'light':'dark'}});$('backup').onclick=async()=>{if(!confirm(t('backupConfirm')))return;let j=await act('backup');if(j){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(j,null,2)],{type:'application/json'}));a.download='RealVPNX-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}};$('restoreBackup').onclick=()=>{if(confirm(t('restoreConfirm')))$('backupFile').click()};$('backupFile').onchange=async e=>{let f=e.target.files[0];if(f&&f.size<=7*1024*1024){await act('restorebackup',{text:await f.text()});fillSettings()}else toast('Backup too large',true);e.target.value=''};$('copyLogs').onclick=async()=>{try{await navigator.clipboard.writeText($('logText').textContent);toast(t('done'))}catch{toast('Clipboard unavailable',true)}};$('exit').onclick=async()=>{if(confirm(t('confirmExit'))){try{await api('exit',{});document.body.innerHTML='<main style="padding:40px;text-align:center">RealVPNX · Closed / بسته شد</main>'}catch(e){toast(e.message,true)}}};
+Object.assign(dict.en,{themeLabel:'Toggle color theme',manageProfile:'Manage profiles',connecting:'Connecting…',disconnecting:'Disconnecting…',compact:'Compact',standard:'Standard',wide:'Wide',quick:'Quick Connect',cancel:'Cancel',traffic:'Traffic & speed',trafficSub:'Live transfer statistics and connection quality',down:'Download',up:'Upload',total:'Total usage',reset:'Reset totals',live:'Live transfer rate',speed:'Internet speed test',downSpeed:'Download speed',upSpeed:'Upload speed',testData:'Test data',startSpeed:'Start speed test',speedHint:'Measures the active proxy using Cloudflare; about 7 MB per test, results are estimates.',subLink:'Subscription link',refreshAll:'Update all',favorites:'★ Favorites',selectAll:'Select visible',group:'Move to group',edit:'Edit config',needCore:'Install Xray first in Settings (official ZIP or automatic).',verifyFail:'Local proxy started but internet verification failed. Try Quick Connect.',verified:'Internet verified',unverified:'Local proxy only · internet not verified',unavailable:'Statistics unavailable',session:'Session',quickHint:'Testing all profiles through Xray',noWorking:'No working profile found'});
+Object.assign(dict.fa,{themeLabel:'تغییر پوستهٔ روشن و تیره',manageProfile:'مدیریت پروفایل‌ها',connecting:'در حال اتصال…',disconnecting:'در حال قطع اتصال…',compact:'کوچک',standard:'معمولی',wide:'عریض',quick:'اتصال هوشمند',cancel:'لغو',traffic:'حجم و سرعت',trafficSub:'آمار زنده ترافیک و کیفیت اتصال',down:'دانلود',up:'آپلود',total:'کل مصرف',reset:'صفر کردن آمار',live:'نرخ انتقال زنده',speed:'تست سرعت اینترنت',downSpeed:'سرعت دانلود',upSpeed:'سرعت آپلود',testData:'حجم تست',startSpeed:'شروع تست سرعت',speedHint:'اندازه‌گیری از طریق پراکسی فعال با Cloudflare؛ حدود ۷ مگابایت، نتیجه تقریبی است.',subLink:'ساب لینک',refreshAll:'به‌روزرسانی همه',favorites:'★ علاقه‌مندی‌ها',selectAll:'انتخاب موارد نمایان',group:'انتقال به گروه',edit:'ویرایش کانفیگ',needCore:'ابتدا هسته Xray را در تنظیمات نصب کنید (خودکار یا ZIP رسمی).',verifyFail:'پراکسی محلی فعال شد اما اینترنت تأیید نشد؛ اتصال هوشمند را امتحان کنید.',verified:'اینترنت تأیید شد',unverified:'پراکسی محلی فعال است؛ اینترنت تأیید نشده',unavailable:'آمار در دسترس نیست',session:'این اتصال',quickHint:'بررسی تمام کانفیگ‌ها از طریق Xray',noWorking:'کانفیگ سالم پیدا نشد'});
+icons.traffic='<path d="M3 17l5-6 4 4 8-10M15 5h5v5"/>';
+let importedSub15='',marked=new Set(), fav=false,history=[],previous=null,rate=[0,0],lastSample=0;const originalList=list;list=function(){let g=$('groupFilter').value;let ps=originalList().filter(p=>(!g||p.group===g)&&(!fav||p.favorite)&&(!importedSub15||p.subId===importedSub15));if($('sort').value==='name')ps.sort((a,b)=>a.name.localeCompare(b.name));if($('sort').value==='latency')ps.sort((a,b)=>(S.results?.[a.id]>=0?S.results[a.id]:1e10)-(S.results?.[b.id]>=0?S.results[b.id]:1e10));return ps};const originalRows=rows;rows=function(ps,full){if(!full)return originalRows(ps,full);if(!ps.length)return originalRows(ps,full);return ps.map(p=>`<div class="server"><input type="checkbox" data-mark="${esc(p.id)}" ${marked.has(p.id)?'checked':''}><button class="${p.favorite?'favorite':''}" data-act="favorite" data-id="${esc(p.id)}">${p.favorite?'★':'☆'}</button><div class="servermain"><b>${esc(p.name)}</b><small>${esc(p.protocol.toUpperCase())} · ${esc(p.host)}:${p.port} · ${esc(p.group||'—')}</small></div><span class="tag">${S.results?.[p.id]!==undefined?(S.results[p.id]<0?'Offline':S.results[p.id]+' ms HTTPS'):esc(metrics[p.id]||'—')}</span><div class="actions">${S.selected===p.id?`<span class="selected">● ${t('active')}</span>`:`<button data-act="select" data-id="${esc(p.id)}">${t('select')}</button>`}<button data-act="test" data-id="${esc(p.id)}">${t('test')}</button><button data-act="edit" data-id="${esc(p.id)}">${t('edit')}</button><button data-act="rename" data-id="${esc(p.id)}">${t('rename')}</button><button data-act="export" data-id="${esc(p.id)}">${t('copy')}</button><button class="danger" data-act="delete" data-id="${esc(p.id)}">${t('delete')}</button></div></div>`).join('')};
+const fmt=n=>n<1024?n+' B':n<1048576?(n/1024).toFixed(1)+' KB':n<1073741824?(n/1048576).toFixed(2)+' MB':(n/1073741824).toFixed(2)+' GB';const originalRender=render;render=function(){if(!S)return;let g=$('groupFilter'),val=g.value;if(page==='servers')swapHTML('groupFilter','<option value="">'+t('all')+'</option>'+[...new Set(S.profiles.map(p=>p.group).filter(Boolean))].sort().map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join(''));if(page==='servers')g.value=[...g.options].some(o=>o.value===val)?val:'';if(importedSub15&&!S.subs.some(x=>x.id===importedSub15))importedSub15='';originalRender();renderAccess15();renderRoute16();$('quick').disabled=busy||S.busy||S.connected;$('cancelQuick').hidden=!(S.busy&&S.progress?.includes(' / '));$('progress').textContent=S.progress?(S.progress==='speed'?t('speed'):S.progress==='verify'?t('verify'):S.progress):'';setText('connectHelp',S.connected?t(S.verified?'verified':'unverified'):!S.core?t('needCore'):'');$('speedStart').disabled=busy||S.busy||!S.connected;$('resetTraffic').disabled=S.busy||busy;$('exitCompact').disabled=S.busy;$('markedCount').textContent=marked.size;$('favOnly').classList.toggle('primary',fav);let a=S.total||{down:0,up:0},b=S.session||{down:0,up:0};$('homeDown').textContent=$('totalDown').textContent=fmt(a.down);$('homeUp').textContent=$('totalUp').textContent=fmt(a.up);$('totalBytes').textContent=fmt(a.down+a.up);$('sessionDown').textContent=t('session')+': '+fmt(b.down);$('sessionUp').textContent=t('session')+': '+fmt(b.up);$('statsState').textContent=S.statsOK?t('live'):t('unavailable');let now=Date.now();if(now-lastSample>2400){if(previous&&S.statsOK&&S.connected&&b.down>=previous.down&&b.up>=previous.up){let dt=(now-lastSample)/1000;rate=[(b.down-previous.down)/dt,(b.up-previous.up)/dt]}else rate=[0,0];previous={...b};lastSample=now;history.push(rate);if(history.length>30)history.shift()}let max=Math.max(1,...history.flat());for(let i=0;i<2;i++)$(i?'upLine':'downLine').setAttribute('points',history.map((p,j)=>`${j*600/29},${120-p[i]/max*110}`).join(' '));$('downRate').textContent='↓ '+fmt(rate[0])+'/s';$('upRate').textContent='↑ '+fmt(rate[1])+'/s'};
+$('quick').onclick=async()=>{if(!S.core){go('settings');toast(t('needCore'),true);return}if(!S.profiles.length){go('servers');$('importDialog').showModal();return}await act('quick')};$('cancelQuick').onclick=async()=>{try{await api('cancelquick',{});await refresh()}catch(e){toast(e.message,true)}};$('windowSize').onchange=async()=>{let size=$('windowSize').value;document.body.classList.toggle('compact',size==='compact');await act('resize',{size})};$('openTraffic').onclick=()=>go('traffic');$('openSubs').onclick=()=>go('subscriptions');$('speedStart').onclick=async()=>{if(!confirm(t('speedHint')))return;let j=await act('speed');if(j){$('speedDown').textContent=j.download.toFixed(2);$('speedUp').textContent=j.upload.toFixed(2)+' Mbps';$('speedPing').textContent=j.ping.toFixed(0)+' ms'}};$('resetTraffic').onclick=()=>{if(confirm(t('reset')))act('resettraffic')};$('groupFilter').onchange=$('sort').onchange=render;$('favOnly').onclick=()=>{fav=!fav;render()};$('selectAll').onclick=()=>{let ps=list();if(ps.every(p=>marked.has(p.id)))ps.forEach(p=>marked.delete(p.id));else ps.forEach(p=>marked.add(p.id));render()};$('serverList').addEventListener('change',e=>{if(e.target.dataset.mark){if(e.target.checked)marked.add(e.target.dataset.mark);else marked.delete(e.target.dataset.mark);$('markedCount').textContent=marked.size}});$('bulkGroup').onclick=async()=>{let name=prompt(t('group'));if(name!==null&&marked.size){await act('group',{ids:[...marked],name});marked.clear();render()}};$('bulkDelete').onclick=async()=>{if(marked.size&&confirm(t('confirmDelete'))){await act('bulkdelete',{ids:[...marked]});marked.clear();render()}};$('closeEdit').onclick=()=>$('editDialog').close();$('saveEdit').onclick=async()=>{if(await act('edit',{id:$('editID').value,text:$('editText').value}))$('editDialog').close()};$('refreshAll').onclick=async()=>{for(let sub of [...(S?.subs||[])])await changeSub15('subrefresh',{id:sub.id})};
+
+const dist15={
+ en:{upstreamHint15:'Also accepted: socks5://, http-proxy:// and https-proxy://. Plain SOCKS5/HTTP do not encrypt the link to the upstream proxy; prefer a trusted local network or TLS.',subAccepted:'Profiles accepted',subOptionalName:'Name (optional)',subViaProxy:'Fetch using RealVPNX’s active proxy',subShow:'Show',subHide:'Hide',subManual:'Import downloaded configs',subNeedURL:'Paste the HTTPS subscription URL from your provider.',browseSub:'View profiles',clearSub:'Show all profiles',subHint15:'Use the provider’s HTTPS feed here, not the general profile importer. Direct download is the default. Review imported profiles, then select and connect when ready.',subFetching:'Downloading and checking the feed…',subNoSwitch:'Profiles are ready; nothing connected automatically.',appAccessShort:'App access',appAccess:'Per-app proxy access',appAccessHint:'Switch to Local proxy, connect, then open a separate Chrome or Edge window. Windows proxy settings and your normal browser profile are not changed by this mode.',appAccessScope:'Web proxy only. Other apps can use the local HTTP/SOCKS5 address if they support manual proxy settings. Not full-device / per-process split tunneling; other traffic is not guaranteed to use RealVPNX.',enableLocal:'Use local-only mode',launchEdge:'Open isolated Edge',launchChrome:'Open isolated Chrome',copyHTTP:'Copy HTTP address',copySOCKS:'Copy SOCKS5 address',readyLocal:'Local proxy connected',selectLocal:'Local mode required',connectLocal:'Connect the local proxy first',browserOpened:'Separate browser launch requested',appLocalSet:'Local mode saved. Connect before launching.',browserWin:'Browser launch is available on Windows only.'},
+ fa:{upstreamHint15:'قالب‌های socks5://، http-proxy:// و https-proxy:// هم پذیرفته می‌شوند. SOCKS5 و HTTP ساده ارتباط با پراکسی مقصد را رمز نمی‌کنند؛ برای شبکهٔ مطمئن استفاده کنید یا TLS را انتخاب کنید.',subAccepted:'کانفیگ معتبر',subOptionalName:'نام اشتراک (اختیاری)',subViaProxy:'دریافت از طریق پراکسی فعال RealVPNX',subShow:'نمایش',subHide:'مخفی',subManual:'واردکردن کانفیگ دانلودشده',subNeedURL:'لینک HTTPS اشتراک را از سرویس‌دهنده کپی کنید.',browseSub:'مشاهدهٔ کانفیگ‌ها',clearSub:'نمایش همهٔ کانفیگ‌ها',subHint15:'لینک HTTPS سرویس‌دهنده را اینجا وارد کنید، نه در فرم کانفیگ تکی. دریافت مستقیم پیش‌فرض است. پس از ورود، کانفیگ را انتخاب کنید و جداگانه وصل شوید.',subFetching:'در حال دریافت و بررسی اشتراک…',subNoSwitch:'کانفیگ‌ها آماده‌اند؛ هیچ اتصالی خودکار برقرار نشد.',appAccessShort:'دسترسی برنامه‌ها',appAccess:'دسترسی پراکسی برای برنامهٔ انتخابی',appAccessHint:'«فقط پراکسی محلی» را فعال کنید، وصل شوید و Chrome یا Edge را در پنجرهٔ جدا باز کنید. این حالت تنظیم پراکسی ویندوز یا پروفایل عادی مرورگر را تغییر نمی‌دهد.',appAccessScope:'این قابلیت پراکسی وب است، نه تونل تفکیکی برای هر فایل EXE. برای برنامه‌های دیگری که پراکسی دستی دارند، آدرس محلی HTTP یا SOCKS5 را وارد کنید.',enableLocal:'فعال‌کردن حالت محلی',launchEdge:'بازکردن Edge جداگانه',launchChrome:'بازکردن Chrome جداگانه',copyHTTP:'کپی آدرس HTTP',copySOCKS:'کپی آدرس SOCKS5',readyLocal:'پراکسی محلی فعال است',selectLocal:'ابتدا حالت محلی را انتخاب کنید',connectLocal:'اول به پراکسی محلی وصل شوید',browserOpened:'درخواست بازشدن مرورگر جداگانه انجام شد',appLocalSet:'حالت محلی ذخیره شد؛ حالا وصل شوید.',browserWin:'بازکردن مرورگر از این بخش فقط در ویندوز در دسترس است.'}
+};
+Object.assign(dict.en,dist15.en);Object.assign(dict.fa,dist15.fa);
+function message15(msg){
+ const local={'browser-invalid':'مرورگر پشتیبانی نمی‌شود.','browser-local-required':t('selectLocal'),'browser-connect-first':t('connectLocal'),'browser-profile-unavailable':'ساخت پوشهٔ جداگانهٔ مرورگر ممکن نشد.','browser-launch-failed':'مرورگر باز نشد. نصب سالم آن را بررسی کنید.','browser-not-installed':'مرورگر در مسیرهای نصب استاندارد پیدا نشد.','browser-windows-only':t('browserWin')};
+ const en={'browser-invalid':'Unsupported browser.','browser-local-required':t('selectLocal'),'browser-connect-first':t('connectLocal'),'browser-profile-unavailable':'Cannot prepare a separate browser profile.','browser-launch-failed':'Could not start the browser. Check the browser installation.','browser-not-installed':'Browser was not found in standard installation locations.','browser-windows-only':t('browserWin')};
+ const routeError=routeMessage16(msg);if(routeError)return routeError;
+ const status=/^Subscription server returned HTTP ([0-9]{3})$/.exec(msg);
+ if(lang==='fa'&&status)return `سرور اشتراک خطای HTTP ${status[1]} داد. اعتبار لینک یا وضعیت سرویس را بررسی کنید.`;
+ return (lang==='fa'?local:en)[msg]||subErrors15[msg]?.[lang]||msg;
+}
+function subStatus15(text,err=false){const e=$('subResult');e.hidden=!text;e.textContent=text;e.toggleAttribute('data-error',err)}
+function hideSub15(){$('subURL').type='password';$('subReveal').dataset.t='subShow';$('subReveal').setAttribute('aria-pressed','false');setText('subReveal',t('subShow'))}
+function viewSubscriptionInput15(url){$('importText').value='';$('importDialog').close();go('subscriptions');hideSub15();$('subURL').value=url;$('subURL').focus();subStatus15(t('subNeedURL'))}
+function browseSub15(id){if(!S?.subs?.some(s=>s.id===id))return;importedSub15=id;$('search').value='';$('filter').value='';$('groupFilter').value='';fav=false;marked.clear();go('servers');$('search').focus()}
+async function changeSub15(action,data){
+ if(!S||S.busy||busy)return null;
+ subStatus15(t('subFetching'));
+ const result=await act(action,{...data,viaProxy:$('subViaProxy').checked});
+ if(result)subStatus15(`${t('subNoSwitch')} ${t('subAccepted')}: ${result.added} · ${t('invalid')}: ${result.invalid}`);
+ return result;
+}
+function renderAccess15(){
+ if(!S)return;
+ $('subViaProxy').disabled=busy||S.busy||!S.connected;
+ if(!S.connected)$('subViaProxy').checked=false;
+ $('subAdd').disabled=busy||S.busy;$('refreshAll').disabled=busy||S.busy||!S.subs.length;
+ const local=S.settings.mode==='local',ready=local&&S.connected;
+ setText('appAccessState',t(ready?'readyLocal':local?'connectLocal':'selectLocal'));
+ $('enableLocal15').disabled=busy||S.busy||local||S.connected;
+ $('launchEdge15').disabled=$('launchChrome15').disabled=!ready||busy||S.busy;
+ const sub=S.subs.find(s=>s.id===importedSub15);$('activeSubFilter').hidden=!sub;if(sub)setText('activeSubName',sub.name);
+}
+$('subReveal').onclick=()=>{const show=$('subURL').type==='password';$('subURL').type=show?'text':'password';$('subReveal').dataset.t=show?'subHide':'subShow';$('subReveal').setAttribute('aria-pressed',String(show));setText('subReveal',t($('subReveal').dataset.t));};
+$('subManual').onclick=()=>{$('importDialog').showModal();$('importText').focus()};
+$('clearSubFilter').onclick=()=>{importedSub15='';marked.clear();render()};
+$('openAppAccess').onclick=()=>{go('settings');$('appAccess15').focus();};
+$('enableLocal15').onclick=async()=>{if(!S||S.connected||busy||S.busy)return;const j=await act('settings',{settings:{...S.settings,mode:'local'}});if(j){fillSettings();setText('appAccessResult',t('appLocalSet'))}};
+$('launchEdge15').onclick=()=>act('appbrowser15',{id:'edge'});
+$('launchChrome15').onclick=()=>act('appbrowser15',{id:'chrome'});
+async function copyProxy15(kind){if(!S)return;const address='127.0.0.1:'+S.settings[kind];try{await navigator.clipboard.writeText(address);toast(t('done'))}catch{prompt(t(kind==='http'?'copyHTTP':'copySOCKS'),address)}}
+$('copyHTTP15').onclick=()=>copyProxy15('http');$('copySOCKS15').onclick=()=>copyProxy15('socks');
+const subErrors15={
+ 'Subscription must be an HTTPS URL':{fa:'نشانی اشتراک باید HTTPS باشد.'},
+ 'Subscription redirect blocked: only HTTPS is allowed':{fa:'لینک به نشانی غیر HTTPS می‌رود. لینک اصلی امن را از سرویس‌دهنده بگیرید.'},
+ 'Subscription redirect limit reached':{fa:'تغییر مسیر لینک بیش از حد بود. لینک اصلی را از سرویس‌دهنده بگیرید.'},
+ 'Clash or Mihomo YAML is not supported; ask the provider for an Xray subscription':{fa:'این فایل برای Clash یا Mihomo است؛ از سرویس‌دهنده لینک اشتراک Xray بگیرید.'},
+ 'No valid profiles; previous subscription preserved':{fa:'کانفیگ قابل‌استفاده پیدا نشد؛ کانفیگ‌های قبلی دست‌نخورده‌اند.'},
+ 'Update would remove the active profile; disconnect first':{fa:'این به‌روزرسانی کانفیگ فعال را حذف می‌کند. ابتدا اتصال را قطع کنید.'},
+ 'Connect first to download through the active proxy':{fa:'برای دریافت از مسیر پراکسی، ابتدا در خود RealVPNX وصل شوید.'},
+ 'Subscription TLS certificate could not be verified':{fa:'گواهی HTTPS سرویس‌دهنده تأیید نشد. لینک و وضعیت گواهی را از سرویس‌دهنده بررسی کنید.'},
+ 'Subscription server name could not be resolved':{fa:'نام سرور اشتراک پیدا نشد. لینک را دوباره از سرویس‌دهنده بگیرید.'},
+ 'Subscription download timed out':{fa:'مهلت دریافت تمام شد. اگر اتصال دیگری در RealVPNX فعال است، دریافت از طریق پراکسی را امتحان کنید.'},
+ 'Subscription download failed':{fa:'دریافت ناموفق بود. لینک یا دسترسی شبکه به سرویس‌دهنده را بررسی کنید.'},
+ 'Subscription response is too large':{fa:'حجم پاسخ اشتراک بیش از حد مجاز است.'},
+ 'Subscription address returned a web page, not profiles':{fa:'لینک یک صفحهٔ وب برگرداند، نه کانفیگ. لینک اشتراک Xray را از سرویس‌دهنده بگیرید.'}
+};
+const routeLabels16={
+ en:{routeGeoHelp16:'GeoIP and Geosite need a matching category in the core’s data files.',routeTitle16:'Routing & core DNS',routeScope16:'Rules apply to traffic entering this Xray instance only. Direct leaves the proxy; this does not change Windows DNS or enforce a system firewall.',routeRules16:'Ordered rules',routeOrder16:'First match wins, then optional LAN bypass, then the active proxy.',routeMatch16:'Match type',routeTarget16:'Domain or IP range',routeAction16:'Send traffic to',routeExact16:'Exact domain',routeSuffix16:'Domain and subdomains',routeProxy16:'Active proxy',routeDirect16:'Direct',routeBlock16:'Block',routeAdd16:'Add to draft',routeSaved16:'Routing settings saved.',routeDNS16:'Resolver',routeStrategy16:'Rule resolution strategy',routeAsIs16:'As supplied',routeOnMiss16:'Resolve if no rule matches',routeDemand16:'Resolve for IP rules',routeResolvers16:'Resolvers, one per line',routeDNSHelp16:'Up to 4 IP addresses or HTTPS DNS endpoints (e.g. /dns-query). This manages Xray resolution, not all app DNS. Plain IP may use unencrypted DNS.',routeSave16:'Save routing',routeRevert16:'Reload saved rules',routeEmpty16:'No custom rules yet.',routeOffline16:'Disconnect to save routing',routeEnabled16:'Custom rules',routeDefault16:'Default policy',routeUp16:'Move earlier',routeDown16:'Move later',routeDelete16:'Remove rule',routeNeed16:'Enter a domain or IP range.',routeDraft16:'Draft updated. Save to apply on the next connection.',routeMax16:'Up to 48 rules are supported.',dnsMax16:'Up to 4 resolver addresses are supported.',routeInvalid16:'Invalid target or action in rule',dnsInvalid16:'Invalid resolver on line',routeStrategyError16:'Unknown rule resolution strategy.'},
+ fa:{routeGeoHelp16:'GeoIP و Geosite فقط با دستهٔ موجود در فایل‌های دادهٔ هسته کار می‌کنند.',routeTitle16:'مسیریابی و DNS هسته',routeScope16:'قواعد فقط روی ترافیک واردشده به Xray اعمال می‌شوند. «مستقیم» از پراکسی عبور نمی‌کند. DNS ویندوز و فایروال تغییر نمی‌کنند.',routeRules16:'قواعد به ترتیب اجرا',routeOrder16:'اولین تطابق اعمال می‌شود، سپس عبور اختیاری شبکهٔ محلی، و در نهایت پراکسی فعال.',routeMatch16:'نوع شرط',routeTarget16:'دامنه یا محدودهٔ IP',routeAction16:'مسیر ترافیک',routeExact16:'دامنهٔ دقیق',routeSuffix16:'دامنه و زیردامنه‌ها',routeProxy16:'پراکسی فعال',routeDirect16:'مستقیم',routeBlock16:'مسدود',routeAdd16:'افزودن به پیش‌نویس',routeSaved16:'تنظیمات مسیریابی ذخیره شد.',routeDNS16:'حل‌کنندهٔ نام',routeStrategy16:'روش بررسی دامنه برای قواعد',routeAsIs16:'بدون تبدیل دامنه به IP',routeOnMiss16:'تبدیل اگر تطابق پیدا نشد',routeDemand16:'تبدیل هنگام بررسی قاعدهٔ IP',routeResolvers16:'آدرس DNS، هرکدام یک خط',routeDNSHelp16:'حداکثر ۴ آدرس IP یا نشانی HTTPS مثل /dns-query. این گزینه DNS خود هسته را تنظیم می‌کند، نه DNS همهٔ برنامه‌ها. DNS با IP ساده ممکن است رمزنگاری نشود.',routeSave16:'ذخیرهٔ مسیریابی',routeRevert16:'بازخوانی تنظیمات ذخیره‌شده',routeEmpty16:'هنوز قاعدهٔ اختصاصی ندارید.',routeOffline16:'برای ذخیره، اول اتصال را قطع کنید',routeEnabled16:'قواعد سفارشی',routeDefault16:'مسیر پیش‌فرض',routeUp16:'انتقال به بالا',routeDown16:'انتقال به پایین',routeDelete16:'حذف قاعده',routeNeed16:'دامنه یا محدودهٔ IP را وارد کنید.',routeDraft16:'پیش‌نویس تغییر کرد. برای اتصال بعدی ذخیره کنید.',routeMax16:'حداکثر ۴۸ قاعده قابل ذخیره است.',dnsMax16:'حداکثر ۴ آدرس DNS مجاز است.',routeInvalid16:'مقصد یا مسیر نامعتبر در قاعدهٔ',dnsInvalid16:'آدرس DNS نامعتبر در خط',routeStrategyError16:'روش بررسی دامنه نامعتبر است.'}
+};
+Object.assign(dict.en,routeLabels16.en);Object.assign(dict.fa,routeLabels16.fa);
+let routeDraft16=null;
+function routeMessage16(msg){
+ const rule=/^route-rule-invalid:(\d+)$/.exec(msg),dns=/^route-dns-invalid:(\d+)$/.exec(msg);
+ if(rule)return t('routeInvalid16')+' '+rule[1];
+ if(dns)return t('dnsInvalid16')+' '+dns[1];
+ const key=({'route-strategy-invalid':'routeStrategyError16','route-rule-limit':'routeMax16','route-dns-limit':'dnsMax16'})[msg];return key?t(key):'';
+}
+function routeNotice16(text,err=false){const n=$('routeStatus16');setText('routeStatus16',text);n.toggleAttribute('data-error',err)}
+function routeLoad16(){if(!S)return;const p=S.settings.routing||{};routeDraft16=(p.rules||[]).map(r=>({...r}));
+ $('routeStrategy16').value=p.strategy||'AsIs';$('routeDNS16').value=(p.dns||[]).join('\n');routeNotice16('');renderRoute16();}
+function renderRoute16(){
+ if(!S||page!=='settings'||!routeDraft16)return;
+ $('routeSave16').disabled=busy||S.busy||S.connected;
+ setText('routeBadge16',t(S.connected?'routeOffline16':S.settings.routing?.rules?.length?'routeEnabled16':'routeDefault16'));
+ const kind={full:'routeExact16',domain:'routeSuffix16',cidr:null,geoip:null,geosite:null}, action={proxy:'routeProxy16',direct:'routeDirect16',block:'routeBlock16'};
+ const btn=(op,i,label,glyph,disabled=false)=>'<button type="button" data-route-do="'+op+'" data-index="'+i+'" title="'+esc(t(label))+'" aria-label="'+esc(t(label))+'"'+(disabled?' disabled':'')+'>'+glyph+'</button>';
+ swapHTML('routeRows16',routeDraft16.length?'<ol class="route-list16">'+routeDraft16.map((r,i)=>'<li class="route-row16"><span class="tag">'+esc(t(action[r.action]))+'</span><bdi><strong>'+esc(r.match)+'</strong><br><span class="small">'+esc(kind[r.kind]?t(kind[r.kind]):({geoip:'GeoIP',geosite:'Geosite'})[r.kind]||'IP / CIDR')+'</span></bdi><div class="row">'+btn('up',i,'routeUp16','↑',i===0)+btn('down',i,'routeDown16','↓',i===routeDraft16.length-1)+btn('delete',i,'routeDelete16','×')+'</div></li>').join('')+'</ol>':'<p class="small">'+esc(t('routeEmpty16'))+'</p>');
+}
+$('routeRows16').onclick=e=>{const b=e.target.closest('[data-route-do]');if(!b||!routeDraft16)return;const i=+b.dataset.index,action=b.dataset.routeDo;
+ if(action==='delete')routeDraft16.splice(i,1);else{const j=i+(action==='up'?-1:1);if(j<0||j>=routeDraft16.length)return;[routeDraft16[i],routeDraft16[j]]=[routeDraft16[j],routeDraft16[i]];}
+ renderRoute16();routeNotice16(t('routeDraft16'));
+};
+$('routeAdd16').onclick=()=>{if(!routeDraft16)return;const input=$('routeMatch16'),match=input.value.trim();
+ if(!match){routeNotice16(t('routeNeed16'),true);input.focus();return}
+ if(routeDraft16.length>=48){routeNotice16(t('routeMax16'),true);return}
+ routeDraft16.push({kind:$('routeKind16').value,match,action:$('routeAction16').value});input.value='';renderRoute16();routeNotice16(t('routeDraft16'));input.focus();
+};
+$('routeRevert16').onclick=routeLoad16;
+$('routeSave16').onclick=async()=>{if(!S||!routeDraft16||busy||S.busy||S.connected)return;const dns=$('routeDNS16').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
+ if(dns.length>4){routeNotice16(t('dnsMax16'),true);return}
+ const routing={strategy:$('routeStrategy16').value,dns,rules:routeDraft16.map(r=>({...r}))};
+ const j=await act('settings',{settings:{...S.settings,routing}});if(j){routeLoad16();routeNotice16(t('routeSaved16'));}
+};
+const autoLabels16={
+ en:{autoSub16:'Auto-refresh',autoSubTitle16:'Automatic subscription updates',autoInterval16:'Refresh interval',autoOff16:'Off',auto15min16:'15 minutes',auto30min16:'30 minutes',auto1hr16:'1 hour',auto6hr16:'6 hours',auto24hr16:'24 hours',autoProxy16:'Only through the active RealVPNX proxy',autoSubHelp16:'Off by default. When enabled, updates start after the interval and run only while RealVPNX is open. Proxy-only mode never falls back to direct. There is no automatic connect or profile switch.',autoWaiting16:'Waiting',autoRunning16:'Updating…',autoProxyWait16:'Waiting for the local proxy',autoOK16:'Last update succeeded',autoFailed16:'Last update failed; previous feed retained',autoNext16:'Next check'},
+ fa:{autoSub16:'به‌روزرسانی خودکار',autoSubTitle16:'زمان‌بندی به‌روزرسانی اشتراک',autoInterval16:'فاصلهٔ به‌روزرسانی',autoOff16:'خاموش',auto15min16:'۱۵ دقیقه',auto30min16:'۳۰ دقیقه',auto1hr16:'۱ ساعت',auto6hr16:'۶ ساعت',auto24hr16:'۲۴ ساعت',autoProxy16:'فقط از پراکسی فعال RealVPNX',autoSubHelp16:'پیش‌فرض خاموش است. بعد از فعال‌سازی، اولین بررسی پس از زمان انتخابی و فقط تا وقتی برنامه باز است انجام می‌شود. در حالت فقط پراکسی، دریافت مستقیم جایگزین نمی‌شود. برنامه خودکار وصل یا کانفیگ را عوض نمی‌کند.',autoWaiting16:'در انتظار',autoRunning16:'در حال دریافت…',autoProxyWait16:'منتظر اتصال پراکسی',autoOK16:'آخرین بررسی موفق بود',autoFailed16:'دریافت ناموفق بود؛ کانفیگ قبلی حفظ شد',autoNext16:'بررسی بعدی'}
+};
+Object.assign(dict.en,autoLabels16.en);Object.assign(dict.fa,autoLabels16.fa);
+const autoState16={waiting:'autoWaiting16',proxy_wait:'autoProxyWait16',running:'autoRunning16',ok:'autoOK16',failed:'autoFailed16'};
+let autoFeed16='';
+function autoSubSummary16(s){
+ if(!s.autoIntervalMinutes)return t('autoSub16')+': '+t('autoOff16');
+ const d=new Date(s.autoNextAt||'');
+ return t(autoState16[s.autoStatus]||'autoWaiting16')+(!isNaN(d)&&s.autoStatus!=='running'?' · '+t('autoNext16')+' '+d.toLocaleString(lang==='fa'?'fa-IR':'en-US'):'');
+}
+function openAutoSub16(id){
+ const sub=S?.subs?.find(x=>x.id===id);if(!sub)return;autoFeed16=id;
+ setText('subAutoName16',sub.name);$('subAutoInterval16').value=String(sub.autoIntervalMinutes||0);
+ $('subAutoVia16').checked=Boolean(sub.autoViaProxy);$('subAutoVia16').disabled=$('subAutoInterval16').value==='0';
+ $('subAutoDialog16').showModal();
+}
+$('subAutoClose16').onclick=()=>$('subAutoDialog16').close();
+$('subAutoInterval16').onchange=()=>{$('subAutoVia16').disabled=$('subAutoInterval16').value==='0'};
+$('subAutoForm16').onsubmit=async e=>{e.preventDefault();if(!autoFeed16||busy||S?.busy)return;
+ const autoIntervalMinutes=+$('subAutoInterval16').value;
+ const autoViaProxy=autoIntervalMinutes>0&&$('subAutoVia16').checked;
+ $('subAutoSave16').disabled=true;
+ try{const j=await act('subauto',{id:autoFeed16,autoIntervalMinutes,autoViaProxy});if(j)$('subAutoDialog16').close();}
+ finally{$('subAutoSave16').disabled=false;}
+};
+$('exitCompact').onclick=()=>$('exit').click();
+$('manageProfile').onclick=()=>go('servers');
+$('homeSearch').addEventListener('input',renderWorkspaceProfiles);
+$('recentList').addEventListener('click',async e=>{const button=e.target.closest('[data-workspace-select]');if(!button||button.disabled||!S||S.connected||busy||S.busy)return;const id=button.dataset.workspaceSelect;await act('select',{id});if(page==='home'&&S.selected===id)$('power').focus({preventScroll:true});});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.target.closest?.('input,textarea,select,[contenteditable]')&&!document.querySelector('dialog[open]')){e.preventDefault();go('servers');$('search').focus();}});
+let pollPending=false;
+async function poll(){if(pollPending)return;pollPending=true;try{await refresh()}catch{}finally{pollPending=false}}
+document.addEventListener('visibilitychange',poll);
+translate();refresh().then(fillSettings).catch(e=>toast(e.message,true));setInterval(poll,3000);
+</script></body></html>
