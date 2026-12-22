@@ -25,12 +25,6 @@ func command(name string, args ...string) (string, error) {
 	return string(b), e
 }
 
-type RegValue struct {
-	Exists      bool
-	Kind, Value string
-}
-type ProxyBackup struct{ Enable, Server RegValue }
-
 func regRead(name string) (RegValue, error) {
 	b, e := command("reg.exe", "query", regKey, "/v", name)
 	if e != nil {

@@ -105,8 +105,8 @@ func (a *App) recover() error {
 	if e != nil {
 		return e
 	}
-	var v ProxyBackup
-	if e = json.Unmarshal(b, &v); e != nil {
+	v, e := decodeProxyBackup(b)
+	if e != nil {
 		return e
 	}
 	if e = restoreProxy(v); e != nil {
@@ -237,7 +237,7 @@ func (a *App) connect() error {
 		if e != nil {
 			return a.rollbackConnection(e)
 		}
-		if e = writeJSON(filepath.Join(a.dir, "proxy-backup.json"), snap); e != nil {
+		if e = saveValidatedProxyBackup(filepath.Join(a.dir, "proxy-backup.json"), snap); e != nil {
 			return a.rollbackConnection(e)
 		}
 		if e = applyProxy(a.d.Settings.HTTP); e != nil {

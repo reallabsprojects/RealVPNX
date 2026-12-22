@@ -8,6 +8,14 @@ A Windows desktop client for connection profiles and local-proxy diagnostics.
 
 **Creator / سازنده:** Amir Mirbagheri / امیر میرباقری · **Real Labs**
 
+## Open source: Falcon 1.6.4 RC1 (source only)
+
+[Desktop source and reproducible build instructions](source/README.md) · [MIT license](LICENSE) · [QA evidence](docs/source-release-qa.md) · [Code signing policy — pending](docs/code-signing-policy.md).
+
+The exact historical 1.6.3 source is available in [this commit](https://github.com/reallabsprojects/RealVPNX/tree/a6027b40b4697111d6e3a770351597f83313e3dd/source). The current source-only 1.6.4 RC1 adds validated proxy recovery. No new executable is distributed; the downloadable 1.6.3 remains unsigned. The 1.6.4 candidate passed 36 race tests and local recovery/PE checks, not native live-routing tests or signing.
+
+**متن‌باز:** سورس ۱٫۶٫۴ RC1 با MIT منتشر شده؛ نصاب جدید منتشر نشده و ۱٫۶٫۳ عمومی فعلاً بدون امضاست. [گزارش آزمون](docs/source-release-qa.md) و [وضعیت امضا](docs/code-signing-policy.md).
+
 ## Falcon 1.6.3 Windows preview
 
 This is an unsigned pre-release for evaluation, not production use. The release verified 32 Go tests, local FA/EN interface checks and installer structure; a separate [clean offline Windows Sandbox test](docs/offline-sandbox-qa-2026-12-22.md) confirmed installation, launch and uninstall. Authenticode signing and live traffic routing remain unverified. Local-proxy diagnostics do not establish device-wide or all-app routing. Compare SHA-256 before use; a checksum is not a publisher signature. Do not bypass Windows protections. The desktop source is now available in [source/](source/README.md); the historical v1.6.3 release tag still points to the original website-era snapshot. The recovered source reproduced the public installer byte-for-byte. [Verify a download and check its signature](docs/verify-installers.md). [Older 1.6.1 preview](https://github.com/reallabsprojects/RealVPNX/releases/tag/v1.6.1).

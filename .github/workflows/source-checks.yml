@@ -1,0 +1,46 @@
+name: Source checks
+on:
+  push:
+    branches: [main]
+    paths: ['source/**', 'tests/**', '.github/workflows/source-checks.yml']
+  pull_request:
+    paths: ['source/**', 'tests/**', '.github/workflows/source-checks.yml']
+permissions:
+  contents: read
+jobs:
+  source-checks:
+    runs-on: ubuntu-latest
+    env:
+      GOTOOLCHAIN: local
+      GOPROXY: 'off'
+      GOSUMDB: 'off'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.26.12'
+          cache: false
+      - name: Public documentation tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Unit tests and local recovery smoke test
+        working-directory: source
+        run: |
+          go test -race ./app
+          go vet ./app
+          mkdir -p dist setup/payload
+          go build -buildvcs=false -trimpath -o dist/RealVPNX-linux-test ./app
+          RV_APP="$PWD/dist/RealVPNX-linux-test" python3 qa-live-structured.py
+      - name: Windows cross-build and unsigned PE verification
+        working-directory: source
+        env:
+          GOOS: windows
+          GOARCH: amd64
+          CGO_ENABLED: '0'
+        run: |
+          python3 scripts/icon_coff.py app/brand/RealVPNX.ico app/branding_windows_amd64.syso RealVPNX.exe
+          python3 scripts/icon_coff.py app/brand/RealVPNX.ico setup/branding_windows_amd64.syso RealVPNX-1.6.4-rc.1-Setup.exe
+          go vet ./app
+          go build -buildvcs=false -trimpath -ldflags '-s -w -H=windowsgui' -o setup/payload/RealVPNX.exe ./app
+          go vet ./setup
+          go build -buildvcs=false -trimpath -ldflags '-s -w -H=windowsgui' -o dist/RealVPNX-1.6.4-rc.1-Setup.exe ./setup
+          python3 qa-pe.py

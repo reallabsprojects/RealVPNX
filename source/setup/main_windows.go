@@ -131,7 +131,7 @@ func run() error {
 		c.Start()
 		return nil
 	}
-	if msg("Install RealVPNX Falcon 1.6.3 for the current user?\n\nWindows 10/11 x64 · No Python required\nXray core is installed separately inside the app.", 0x24) != 6 {
+	if msg("Install RealVPNX Falcon 1.6.4-rc.1 for the current user?\n\nWindows 10/11 x64 · No Python required\nXray core is installed separately inside the app.", 0x24) != 6 {
 		return nil
 	}
 	if e := os.MkdirAll(dir, 0755); e != nil {
@@ -159,7 +159,7 @@ func run() error {
 	if e = shortcuts(exe, un); e != nil {
 		return e
 	}
-	for k, v := range map[string]string{"DisplayName": "RealVPNX Desktop", "DisplayVersion": "1.6.3", "Publisher": "RealVPNX", "InstallLocation": dir, "DisplayIcon": exe, "UninstallString": "\"" + un + "\" --uninstall"} {
+	for k, v := range map[string]string{"DisplayName": "RealVPNX Desktop", "DisplayVersion": "1.6.4-rc.1", "Publisher": "RealVPNX", "InstallLocation": dir, "DisplayIcon": exe, "UninstallString": "\"" + un + "\" --uninstall"} {
 		if e = regadd(k, v); e != nil {
 			return e
 		}

@@ -7,8 +7,6 @@ import (
 	"os/exec"
 )
 
-type ProxyBackup struct{}
-
 func hide(c *exec.Cmd)                    {}
 func snapshotProxy() (ProxyBackup, error) { return ProxyBackup{}, fmt.Errorf("Windows only") }
 func applyProxy(int) error                { return fmt.Errorf("Windows only") }

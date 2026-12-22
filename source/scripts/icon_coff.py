@@ -3,6 +3,32 @@ import struct as st
 from pathlib import Path
 import sys
 ico=Path(sys.argv[1]).read_bytes()
+version='1.6.4-rc.1'
+filename=sys.argv[3] if len(sys.argv)>3 else 'RealVPNX.exe'
+
+def aligned(b):
+    return b+bytes((-len(b))%4)
+def wstr(s):
+    return (s+'\0').encode('utf-16le')
+def vsblock(key, value=b'', kind=0, value_len=None, children=()):
+    b=aligned(bytes(6)+wstr(key))+value
+    if children:
+        b=aligned(b)
+        for i,c in enumerate(children):
+            b+=c
+            if i+1<len(children): b=aligned(b)
+    if value_len is None: value_len=len(value)//2 if kind==1 else len(value)
+    return st.pack('<HHH',len(b),value_len,kind)+b[6:]
+def sfield(k,v): return vsblock(k,wstr(v),kind=1)
+fixed=st.pack('<13I',0xFEEF04BD,0x00010000,(1<<16)|6,(4<<16)|1,(1<<16)|6,(4<<16)|1,0x3f,2,0x40004,1,0,0,0)
+strings=vsblock('040904b0',kind=1,children=tuple(sfield(k,v) for k,v in [
+    ('CompanyName','Real Labs'),('FileDescription','RealVPNX Falcon Setup' if 'Setup' in filename else 'RealVPNX Falcon'),
+    ('FileVersion',version),('InternalName',filename),('LegalCopyright','Copyright 2026 Amir Mirbagheri / Real Labs'),
+    ('OriginalFilename',filename),('ProductName','RealVPNX Falcon'),('ProductVersion',version)]))
+sfi=vsblock('StringFileInfo',kind=1,children=(strings,))
+translation=vsblock('Translation',st.pack('<HH',0x409,1200))
+vfi=vsblock('VarFileInfo',kind=1,children=(translation,))
+version_data=vsblock('VS_VERSION_INFO',fixed,children=(sfi,vfi))
 reserved,kind,count=st.unpack_from('<HHH',ico)
 assert (reserved,kind)==(0,1) and 1<=count<=32
 images=[];group=bytearray(ico[:6])
@@ -28,7 +54,7 @@ def tree(d):
             patch(at+4,record)
             rel.append((record,v))
     return pos
-tree({3:{i:{1033:img} for i,img in images},14:{1:{1033:bytes(group)}}})
+tree({3:{i:{1033:img} for i,img in images},14:{1:{1033:bytes(group)}},16:{1:{1033:version_data}}})
 for record,value in rel:
     data=put(value+bytes((-len(value))%4))
     patch(record,data)
